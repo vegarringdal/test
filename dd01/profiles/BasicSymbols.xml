@@ -4448,7 +4448,7 @@
                   </AggregatedDataValue>
                 </Data>
                 <Data property="EndAngle">
-                  <Double>450.0</Double>
+                  <Double>90.0</Double>
                 </Data>
                 <Data property="HorizontalSemiAxis">
                   <Double>2.0</Double>
@@ -6735,7 +6735,7 @@
                   </AggregatedDataValue>
                 </Data>
                 <Data property="EndAngle">
-                  <Double>360.0</Double>
+                  <Double>0.0</Double>
                 </Data>
                 <Data property="HorizontalSemiAxis">
                   <Double>15.0</Double>
@@ -7149,7 +7149,7 @@
                   </AggregatedDataValue>
                 </Data>
                 <Data property="EndAngle">
-                  <Double>450.0</Double>
+                  <Double>90.0</Double>
                 </Data>
                 <Data property="HorizontalSemiAxis">
                   <Double>7.0</Double>
@@ -7463,7 +7463,7 @@
                   </AggregatedDataValue>
                 </Data>
                 <Data property="EndAngle">
-                  <Double>360.0</Double>
+                  <Double>0.0</Double>
                 </Data>
                 <Data property="HorizontalSemiAxis">
                   <Double>12.0</Double>
@@ -10282,7 +10282,7 @@
                   </AggregatedDataValue>
                 </Data>
                 <Data property="EndAngle">
-                  <Double>450.0</Double>
+                  <Double>90.0</Double>
                 </Data>
                 <Data property="HorizontalSemiAxis">
                   <Double>4.0</Double>
@@ -12038,7 +12038,7 @@
                   </AggregatedDataValue>
                 </Data>
                 <Data property="EndAngle">
-                  <Double>360.0</Double>
+                  <Double>0.0</Double>
                 </Data>
                 <Data property="HorizontalSemiAxis">
                   <Double>12.0</Double>
@@ -14527,7 +14527,7 @@
                   </AggregatedDataValue>
                 </Data>
                 <Data property="EndAngle">
-                  <Double>360.0</Double>
+                  <Double>0.0</Double>
                 </Data>
                 <Data property="HorizontalSemiAxis">
                   <Double>3.0</Double>

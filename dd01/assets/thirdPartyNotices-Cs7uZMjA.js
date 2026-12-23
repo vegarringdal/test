@@ -735,7 +735,7 @@ has requested that any alterations which yield different font metrics be
 given a different name.
 
 $Id$
-`}],n=[{name:`DEXPI information model`,version:`2.0`,license:`CC BY 4.0`,text:`The class model comes from the DEXPI 2.0 specification by the DEXPI Initiative,
+`}],n=[{name:`DEXPI information model`,version:`2.0.0 and 2.0.1`,license:`CC BY 4.0`,text:`The class model comes from the DEXPI specification by the DEXPI Initiative,
 https://gitlab.com/dexpi/Specification, used under the Creative Commons
 Attribution 4.0 International license, https://creativecommons.org/licenses/by/4.0/.
 It was converted to another file format.`},{name:`DISC Profile and example sheets`,version:`0.6.8 and 0.6.6`,license:`none stated`,text:`Made by DISC (Equinor, Aker BP, Aker Solutions and Aibel) and published in
