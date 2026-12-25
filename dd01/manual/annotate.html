@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notes, shapes and clouds - DEXPI Designer manual</title>
+<script>document.documentElement.dataset.theme = localStorage.getItem("dexpi-designer:theme") === "dark" ? "dark" : "light";</script>
+<link rel="stylesheet" href="manual.css">
+<script type="module" src="manual.js" data-theme-key="dexpi-designer:theme"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header>
+<button type="button" id="menu-button" aria-label="Pages" aria-expanded="false" aria-controls="menu">☰</button>
+<a class="name" href="index.html">DEXPI Designer <span>manual</span></a>
+<div class="search" role="search">
+<input type="search" id="search" placeholder="Search the manual" aria-label="Search the manual" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found">
+<kbd>/</kbd>
+<ol id="found" role="listbox" aria-label="Found" hidden></ol>
+</div>
+<button type="button" id="theme-button" aria-label="Switch between light and dark">◐</button>
+<a class="app" href="../index.html">Open the app</a>
+</header>
+<div class="page">
+<nav id="menu" aria-label="Pages of the manual"><h2>Start</h2><ul><li><a href="index.html">DEXPI Designer manual</a></li><li><a href="getting-started.html">Your first P&amp;ID</a></li><li><a href="tasks.html">How do I …?</a></li><li><a href="screen.html">The screen</a></li></ul>
+<h2>Draw</h2><ul><li><a href="items.html">Items and symbols</a></li><li><a href="lines.html">Pipes</a></li><li><a href="instruments.html">Instruments and signals</a></li><li><a href="properties.html">Properties and tags</a></li><li><a href="annotate.html" aria-current="page">Notes, shapes and clouds</a></li><li><a href="sheet-setup.html">Paper, frame and title block</a></li></ul>
+<h2>Projects</h2><ul><li><a href="files.html">Files and saving</a></li><li><a href="many-sheets.html">Many sheets</a></li><li><a href="lists.html">Lists, search and model</a></li><li><a href="export.html">Export and print</a></li></ul>
+<h2>Check</h2><ul><li><a href="checking.html">Check a drawing</a></li><li><a href="clean-up.html">Clean up</a></li><li><a href="review.html">Look closer and compare</a></li></ul>
+<h2>Profiles</h2><ul><li><a href="profiles.html">Design a profile</a></li><li><a href="control-diagrams.html">Control diagrams</a></li></ul>
+<h2>Reference</h2><ul><li><a href="shortcuts.html">Shortcuts</a></li><li><a href="checks.html">All checks</a></li><li><a href="symbols.html">Symbols of the DISC Profile</a></li><li><a href="dexpi.html">DEXPI in five minutes</a></li><li><a href="trouble.html">When something is wrong</a></li></ul></nav>
+<main id="main">
+<h1 id="notes-shapes-and-clouds">Notes, shapes and clouds</h1>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:687px" data-w="687" data-h="323"><img src="images/annotate.webp" alt="A frame, a note and a revision cloud" width="687" height="323" loading="lazy"></button><figcaption>A frame, a note and a revision cloud</figcaption></figure>
+<h2 id="texts">Texts<a class="here" href="#texts" aria-label="Link to this part">#</a></h2>
+<p>Press <kbd>T</kbd> and click.</p>
+<ul>
+<li><strong>On an object</strong>, the text becomes its label. It moves along with the object.</li>
+<li><strong>On empty paper</strong>, it is a free text.</li>
+</ul>
+<p>Double-check whether you need one: tags and line numbers come from <a href="properties.html#tags-on-the-drawing">properties</a>.
+Drag a label to move it. Select it to change its words and size under Properties.</p>
+<h2 id="notes">Notes<a class="here" href="#notes" aria-label="Link to this part">#</a></h2>
+<ol class="steps">
+<li>Select what the note is about.</li>
+<li>Press <kbd>N</kbd> and click where the note should stand.</li>
+<li>Type the note.</li>
+</ol>
+<p>It gets the next number, and each object gets a small <strong>NOTE 1</strong> beside it. Delete the note and
+those go too. In the data, the note belongs to the objects.</p>
+<h2 id="shapes">Shapes<a class="here" href="#shapes" aria-label="Link to this part">#</a></h2>
+<p><strong>Shape…</strong> in the ribbon has lines, boxes and ellipses. Use them for what stands for nothing in the
+plant, such as a frame round a package. Keys: <kbd>J</kbd> line, <kbd>Q</kbd> box, <kbd>E</kbd> ellipse.</p>
+<ul>
+<li>A line: click each corner, and double-click to end.</li>
+<li>A box or ellipse: drag from corner to corner.</li>
+<li>A line that starts on a text is a leader line, and belongs to that text.</li>
+</ul>
+<p>Drag the handles of a shape to change it.</p>
+<aside class="box warning"><strong class="box-title">Watch out</strong><p>A line drawn as a shape is no pipe. It connects nothing, and other programs only see a line.</p>
+</aside>
+<h2 id="revision-clouds">Revision clouds<a class="here" href="#revision-clouds" aria-label="Link to this part">#</a></h2>
+<p>Press <kbd>A</kbd> and click each corner. Click the first one again to close the cloud.</p>
+<figure class="film"><video src="clips/draw-cloud.webm" poster="clips/draw-cloud.webp" muted loop playsinline controls preload="none" aria-label="Drawing a cloud"></video><figcaption>Drawing a cloud</figcaption></figure>
+<ul>
+<li>Drag instead of clicking for a cloud round a rectangle.</li>
+<li><kbd>S</kbd> <span class="then">then</span> <kbd>O</kbd> draws one round what is selected.</li>
+<li>The triangle has the revision number of the sheet. Right-click the cloud to take it away or put it back.</li>
+<li>Drag the corners to change a cloud.</li>
+<li><strong>Shape…</strong>, <strong>Clouds around changes…</strong> draws clouds round everything that is <a href="review.html#clouds-around-changes">different from an earlier version</a>.</li>
+<li><strong>Shape…</strong>, <strong>Remove all clouds</strong> clears the sheet for the next revision.</li>
+</ul>
+<h2 id="property-breaks">Property breaks<a class="here" href="#property-breaks" aria-label="Link to this part">#</a></h2>
+<p>A break marks where something changes along a pipe, such as the piping class or the insulation.</p>
+<ol class="steps">
+<li>Search for <code>break</code> in the Symbols panel, and place a break on the pipe.</li>
+<li>The pipe is split there. Fill in the piping class or other properties on each side.</li>
+<li>Select the break and click <strong>Fill in from pipes</strong> under Properties. It takes the values from both sides.</li>
+</ol>
+<p>Without a break, a change of piping class is listed under <a href="checks.html#con-005">Problems</a>.</p>
+<h2 id="equipment-boxes">Equipment boxes<a class="here" href="#equipment-boxes" aria-label="Link to this part">#</a></h2>
+<p>The tables with design data of a pump or vessel are symbols too.</p>
+<ol class="steps">
+<li>Search for <code>equipment box</code>.</li>
+<li>Choose the one for your equipment, and place it on the sheet.</li>
+<li>Fill in the design data under Properties. The box shows the values.</li>
+</ol>
+<p>The captions and values are two symbols, but you place, move and delete them as one.</p>
+
+<nav class="turn" aria-label="Pages before and after"><a class="before" href="properties.html"><small>Before</small>Properties and tags</a><a class="after" href="sheet-setup.html"><small>Next</small>Paper, frame and title block</a></nav>
+</main>
+<aside class="contents"><h2>On this page</h2><ul><li><a href="#texts">Texts</a></li><li><a href="#notes">Notes</a></li><li><a href="#shapes">Shapes</a></li><li><a href="#revision-clouds">Revision clouds</a></li><li><a href="#property-breaks">Property breaks</a></li><li><a href="#equipment-boxes">Equipment boxes</a></li></ul></aside>
+</div>
+</body>
+</html>

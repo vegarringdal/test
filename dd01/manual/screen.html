@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The screen - DEXPI Designer manual</title>
+<script>document.documentElement.dataset.theme = localStorage.getItem("dexpi-designer:theme") === "dark" ? "dark" : "light";</script>
+<link rel="stylesheet" href="manual.css">
+<script type="module" src="manual.js" data-theme-key="dexpi-designer:theme"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header>
+<button type="button" id="menu-button" aria-label="Pages" aria-expanded="false" aria-controls="menu">☰</button>
+<a class="name" href="index.html">DEXPI Designer <span>manual</span></a>
+<div class="search" role="search">
+<input type="search" id="search" placeholder="Search the manual" aria-label="Search the manual" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found">
+<kbd>/</kbd>
+<ol id="found" role="listbox" aria-label="Found" hidden></ol>
+</div>
+<button type="button" id="theme-button" aria-label="Switch between light and dark">◐</button>
+<a class="app" href="../index.html">Open the app</a>
+</header>
+<div class="page">
+<nav id="menu" aria-label="Pages of the manual"><h2>Start</h2><ul><li><a href="index.html">DEXPI Designer manual</a></li><li><a href="getting-started.html">Your first P&amp;ID</a></li><li><a href="tasks.html">How do I …?</a></li><li><a href="screen.html" aria-current="page">The screen</a></li></ul>
+<h2>Draw</h2><ul><li><a href="items.html">Items and symbols</a></li><li><a href="lines.html">Pipes</a></li><li><a href="instruments.html">Instruments and signals</a></li><li><a href="properties.html">Properties and tags</a></li><li><a href="annotate.html">Notes, shapes and clouds</a></li><li><a href="sheet-setup.html">Paper, frame and title block</a></li></ul>
+<h2>Projects</h2><ul><li><a href="files.html">Files and saving</a></li><li><a href="many-sheets.html">Many sheets</a></li><li><a href="lists.html">Lists, search and model</a></li><li><a href="export.html">Export and print</a></li></ul>
+<h2>Check</h2><ul><li><a href="checking.html">Check a drawing</a></li><li><a href="clean-up.html">Clean up</a></li><li><a href="review.html">Look closer and compare</a></li></ul>
+<h2>Profiles</h2><ul><li><a href="profiles.html">Design a profile</a></li><li><a href="control-diagrams.html">Control diagrams</a></li></ul>
+<h2>Reference</h2><ul><li><a href="shortcuts.html">Shortcuts</a></li><li><a href="checks.html">All checks</a></li><li><a href="symbols.html">Symbols of the DISC Profile</a></li><li><a href="dexpi.html">DEXPI in five minutes</a></li><li><a href="trouble.html">When something is wrong</a></li></ul></nav>
+<main id="main">
+<h1 id="the-screen">The screen</h1>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:1700px" data-w="1700" data-h="950"><img src="images/screen.webp" alt="The whole window" width="1700" height="950" loading="lazy"><span class="mark" style="left:0.059%;top:0.105%;width:99.882%;height:11.579%"><span class="sign tl">1</span></span><span class="mark" style="left:0.059%;top:11.684%;width:18.000%;height:53.053%"><span class="sign tr">2</span></span><span class="mark" style="left:18.118%;top:14.211%;width:59.824%;height:64.947%"><span class="sign c">3</span></span><span class="mark" style="left:18.118%;top:78.526%;width:59.824%;height:3.579%"><span class="sign tr">4</span></span><span class="mark" style="left:78.000%;top:11.684%;width:21.941%;height:88.211%"><span class="sign tr">5</span></span><span class="mark" style="left:18.059%;top:82.211%;width:59.941%;height:17.684%"><span class="sign tr">6</span></span><span class="mark" style="left:0.059%;top:64.737%;width:18.000%;height:35.158%"><span class="sign tr">7</span></span></button><figcaption>The whole window</figcaption></figure>
+<ol class="legend">
+<li><strong>Ribbon</strong>: the tools and commands</li>
+<li><strong>Sheets</strong>, with the <strong>Symbols</strong> and <strong>Model</strong> panels behind it</li>
+<li><strong>The drawing</strong></li>
+<li><strong>Under the drawing</strong>: what to do next, warnings and the zoom</li>
+<li><strong>Properties</strong> of what is selected, and the <strong>Settings</strong> behind it</li>
+<li><strong>Problems</strong>, with Clean up, Lines, Lists and Find behind it</li>
+<li><strong>Project map</strong>: all sheets and the lines between them</li>
+</ol>
+<h2 id="ribbon">Ribbon<a class="here" href="#ribbon" aria-label="Link to this part">#</a></h2>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:1700px" data-w="1700" data-h="108"><img src="images/ribbon.webp" alt="The ribbon" width="1700" height="108" loading="lazy"><span class="mark" style="left:0.118%;top:1.852%;width:10.235%;height:96.296%"><span class="sign tl">1</span></span><span class="mark" style="left:10.000%;top:1.852%;width:5.412%;height:96.296%"><span class="sign tl">2</span></span><span class="mark" style="left:15.118%;top:1.852%;width:22.176%;height:96.296%"><span class="sign tl">3</span></span><span class="mark" style="left:36.882%;top:1.852%;width:10.824%;height:96.296%"><span class="sign tl">4</span></span><span class="mark" style="left:47.353%;top:1.852%;width:12.412%;height:96.296%"><span class="sign tl">5</span></span><span class="mark" style="left:59.412%;top:1.852%;width:9.118%;height:96.296%"><span class="sign tl">6</span></span><span class="mark" style="left:68.176%;top:1.852%;width:24.059%;height:96.296%"><span class="sign tl">7</span></span><span class="mark" style="left:91.882%;top:1.852%;width:4.824%;height:96.296%"><span class="sign tl">8</span></span></button><figcaption>The ribbon</figcaption></figure>
+<ol class="legend">
+<li>Projects, saving and export</li>
+<li>Undo and redo</li>
+<li>Drawing tools</li>
+<li>Copy, paste, turn, mirror and find</li>
+<li>Line up, spread and number what is selected</li>
+<li>The grid, and the step that things snap to</li>
+<li>Show or hide each panel, switch between light and dark, and put the panels back</li>
+<li>This manual</li>
+</ol>
+<p>When a profile is open instead of a sheet, the ribbon has the tools for drawing symbols.</p>
+<h2 id="under-the-drawing">Under the drawing<a class="here" href="#under-the-drawing" aria-label="Link to this part">#</a></h2>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:1022px" data-w="1022" data-h="38"><img src="images/status-line.webp" alt="The line under the drawing" width="1022" height="38" loading="lazy"><span class="mark" style="left:1.076%;top:23.684%;width:63.699%;height:57.895%"><span class="sign t">1</span></span><span class="mark" style="left:64.579%;top:18.421%;width:2.544%;height:68.421%"><span class="sign t">2</span></span><span class="mark" style="left:66.928%;top:18.421%;width:9.198%;height:68.421%"><span class="sign t">3</span></span><span class="mark" style="left:75.930%;top:18.421%;width:10.959%;height:68.421%"><span class="sign t">4</span></span><span class="mark" style="left:86.693%;top:18.421%;width:12.329%;height:68.421%"><span class="sign t">5</span></span></button><figcaption>The line under the drawing</figcaption></figure>
+<ol class="legend">
+<li>What the tool in use does, and what to do next</li>
+<li>A padlock that <a href="files.html#lock-a-sheet">locks the sheet</a></li>
+<li><strong>Highlight</strong>: <a href="review.html">views that help you look</a></li>
+<li>How many <a href="checking.html#open-ends">open ends</a> there are. Click to hide or show the circles</li>
+<li>The zoom, and a button that shows the whole sheet</li>
+</ol>
+<p>More buttons come up when there is a reason: the line type while you draw, <a href="checking.html#quick-fixes">quick fixes</a>, and a reminder when much is not saved to files.</p>
+<h2 id="move-around-the-sheet">Move around the sheet<a class="here" href="#move-around-the-sheet" aria-label="Link to this part">#</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>To …</th>
+<th>Do this</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>zoom</td>
+<td>Turn the wheel, pinch, or press <kbd>Z</kbd> <span class="then">then</span> <kbd>I</kbd> and <kbd>Z</kbd> <span class="then">then</span> <kbd>O</kbd></td>
+</tr>
+<tr>
+<td>move the view</td>
+<td>Hold <kbd>Space</kbd> and drag, drag with the middle mouse button, or use the Pan tool (<kbd>H</kbd>)</td>
+</tr>
+<tr>
+<td>see the whole sheet</td>
+<td><kbd>F</kbd></td>
+</tr>
+<tr>
+<td>see what is selected</td>
+<td><kbd>Z</kbd> <span class="then">then</span> <kbd>S</kbd></td>
+</tr>
+<tr>
+<td>go somewhere else on a large sheet</td>
+<td>Click in the overview in the corner. <kbd>O</kbd> hides it</td>
+</tr>
+</tbody></table></div>
+<p>On a trackpad, choose <strong>Wheel moves</strong> in Settings. Two fingers then move the sheet and a pinch zooms.</p>
+<h2 id="panels">Panels<a class="here" href="#panels" aria-label="Link to this part">#</a></h2>
+<p>Drag the tab of a panel to put it somewhere else. The Panels section of the ribbon shows and hides
+them, as does <kbd>P</kbd> and a letter, such as <kbd>P</kbd> <span class="then">then</span> <kbd>P</kbd> for Properties. <strong>Reset</strong> (<kbd>P</kbd> <span class="then">then</span> <kbd>R</kbd>)
+puts them all back.</p>
+<h2 id="grid-and-snapping">Grid and snapping<a class="here" href="#grid-and-snapping" aria-label="Link to this part">#</a></h2>
+<p><strong>Grid</strong> is the distance between the lines you see, and <strong>Snap</strong> the step things land on. They are
+apart, so you can have lines every 10 mm and still work to 1 mm. Set Snap to 0 to turn it off, or hold
+<kbd>Alt</kbd> while you drag. <kbd>G</kbd> hides the grid.</p>
+<h2 id="settings">Settings<a class="here" href="#settings" aria-label="Link to this part">#</a></h2>
+<p>Open the <strong>Settings</strong> panel (<kbd>P</kbd> <span class="then">then</span> <kbd>G</kbd>). Settings are kept in this browser, and not in your files.</p>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:372px" data-w="372" data-h="420"><img src="images/settings-drawing.webp" alt="Drawing settings" width="372" height="420" loading="lazy"></button><figcaption>Drawing settings</figcaption></figure>
+<ul>
+<li><strong>Drawing</strong>: grid lines or dots, what the wheel does, the overview, and gaps where lines cross.</li>
+<li><strong>Shortcuts</strong>: every key can be changed. Click <strong>Record</strong>, press the new keys and wait a moment. <strong>Export keymap</strong> saves them to a file, and <strong>Import keymap</strong> reads it on another computer.</li>
+<li><strong>About</strong>: the version, licences and references.</li>
+</ul>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:372px" data-w="372" data-h="420"><img src="images/settings-shortcuts.webp" alt="Changing shortcuts" width="372" height="420" loading="lazy"></button><figcaption>Changing shortcuts</figcaption></figure>
+<p><kbd>Alt</kbd><span class="plus">+</span><kbd>T</kbd> switches between light and dark.</p>
+
+<nav class="turn" aria-label="Pages before and after"><a class="before" href="tasks.html"><small>Before</small>How do I …?</a><a class="after" href="items.html"><small>Next</small>Items and symbols</a></nav>
+</main>
+<aside class="contents"><h2>On this page</h2><ul><li><a href="#ribbon">Ribbon</a></li><li><a href="#under-the-drawing">Under the drawing</a></li><li><a href="#move-around-the-sheet">Move around the sheet</a></li><li><a href="#panels">Panels</a></li><li><a href="#grid-and-snapping">Grid and snapping</a></li><li><a href="#settings">Settings</a></li></ul></aside>
+</div>
+</body>
+</html>

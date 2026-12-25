@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instruments and signals - DEXPI Designer manual</title>
+<script>document.documentElement.dataset.theme = localStorage.getItem("dexpi-designer:theme") === "dark" ? "dark" : "light";</script>
+<link rel="stylesheet" href="manual.css">
+<script type="module" src="manual.js" data-theme-key="dexpi-designer:theme"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header>
+<button type="button" id="menu-button" aria-label="Pages" aria-expanded="false" aria-controls="menu">☰</button>
+<a class="name" href="index.html">DEXPI Designer <span>manual</span></a>
+<div class="search" role="search">
+<input type="search" id="search" placeholder="Search the manual" aria-label="Search the manual" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found">
+<kbd>/</kbd>
+<ol id="found" role="listbox" aria-label="Found" hidden></ol>
+</div>
+<button type="button" id="theme-button" aria-label="Switch between light and dark">◐</button>
+<a class="app" href="../index.html">Open the app</a>
+</header>
+<div class="page">
+<nav id="menu" aria-label="Pages of the manual"><h2>Start</h2><ul><li><a href="index.html">DEXPI Designer manual</a></li><li><a href="getting-started.html">Your first P&amp;ID</a></li><li><a href="tasks.html">How do I …?</a></li><li><a href="screen.html">The screen</a></li></ul>
+<h2>Draw</h2><ul><li><a href="items.html">Items and symbols</a></li><li><a href="lines.html">Pipes</a></li><li><a href="instruments.html" aria-current="page">Instruments and signals</a></li><li><a href="properties.html">Properties and tags</a></li><li><a href="annotate.html">Notes, shapes and clouds</a></li><li><a href="sheet-setup.html">Paper, frame and title block</a></li></ul>
+<h2>Projects</h2><ul><li><a href="files.html">Files and saving</a></li><li><a href="many-sheets.html">Many sheets</a></li><li><a href="lists.html">Lists, search and model</a></li><li><a href="export.html">Export and print</a></li></ul>
+<h2>Check</h2><ul><li><a href="checking.html">Check a drawing</a></li><li><a href="clean-up.html">Clean up</a></li><li><a href="review.html">Look closer and compare</a></li></ul>
+<h2>Profiles</h2><ul><li><a href="profiles.html">Design a profile</a></li><li><a href="control-diagrams.html">Control diagrams</a></li></ul>
+<h2>Reference</h2><ul><li><a href="shortcuts.html">Shortcuts</a></li><li><a href="checks.html">All checks</a></li><li><a href="symbols.html">Symbols of the DISC Profile</a></li><li><a href="dexpi.html">DEXPI in five minutes</a></li><li><a href="trouble.html">When something is wrong</a></li></ul></nav>
+<main id="main">
+<h1 id="instruments-and-signals">Instruments and signals</h1>
+<p>An instrument can be connected with a line, or sit straight on what it measures.</p>
+<h2 id="attach-an-instrument">Attach an instrument<a class="here" href="#attach-an-instrument" aria-label="Link to this part">#</a></h2>
+<p>Put the instrument on a pipe, valve, nozzle, actuator or vessel. What it will be attached to lights up.</p>
+<figure class="film"><video src="clips/attach-instrument.webm" poster="clips/attach-instrument.webp" muted loop playsinline controls preload="none" aria-label="Attaching a gauge, and pulling it off"></video><figcaption>Attaching a gauge, and pulling it off</figcaption></figure>
+<ul>
+<li>It moves along with what it sits on.</li>
+<li><strong>Pull it off</strong> and it gets a line to where it was. It still measures the same.</li>
+<li><kbd>S</kbd> <span class="then">then</span> <kbd>T</kbd> attaches or detaches the instrument that is selected, without moving it.</li>
+</ul>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:816px" data-w="816" data-h="381"><img src="images/attached.webp" alt="An instrument that sits on a pipe" width="816" height="381" loading="lazy"></button><figcaption>An instrument that sits on a pipe</figcaption></figure>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:816px" data-w="816" data-h="381"><img src="images/pulled-off.webp" alt="The same one after it was pulled off" width="816" height="381" loading="lazy"></button><figcaption>The same one after it was pulled off</figcaption></figure>
+<h2 id="draw-a-signal">Draw a signal<a class="here" href="#draw-a-signal" aria-label="Link to this part">#</a></h2>
+<ol class="steps">
+<li>Press <kbd>I</kbd>, or click <strong>Signal</strong> in the ribbon.</li>
+<li>Click where the signal comes from.</li>
+<li>Click corners if you want them.</li>
+<li>Click where it goes.</li>
+</ol>
+<p>What you connect decides what it means:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>From</th>
+<th>To</th>
+<th>It becomes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A pipe, nozzle or vessel</td>
+<td>An instrument</td>
+<td>A measuring line</td>
+</tr>
+<tr>
+<td>An instrument</td>
+<td>Another instrument</td>
+<td>A signal</td>
+</tr>
+<tr>
+<td>An instrument</td>
+<td>An actuator</td>
+<td>A signal that controls the valve</td>
+</tr>
+<tr>
+<td>An instrument</td>
+<td>Electrical equipment</td>
+<td>A command</td>
+</tr>
+<tr>
+<td>Anything</td>
+<td>The line of another signal</td>
+<td>The same as where that line goes</td>
+</tr>
+</tbody></table></div>
+<p>At a nozzle or a pipe both measuring and controlling are possible. Right-click the line and choose
+<strong>Make it a …</strong> to change it.</p>
+<p>Drag the end of a signal to move it to something else. Signals have line types too, such as electrical,
+pneumatic and hydraulic. Choose one the same way as <a href="lines.html#line-types">for pipes</a>.</p>
+<h2 id="see-what-it-is-connected-to">See what it is connected to<a class="here" href="#see-what-it-is-connected-to" aria-label="Link to this part">#</a></h2>
+<p>Select an instrument. <strong>Instrument connections</strong> under Properties lists what it measures at and what it
+controls. Select a pipe or valve, and it lists the instruments there. Click a row to go to it.</p>
+<h2 id="valves-with-an-actuator">Valves with an actuator<a class="here" href="#valves-with-an-actuator" aria-label="Link to this part">#</a></h2>
+<ol class="steps">
+<li>Place an <em>actuated</em> valve, such as <strong>ND0183B</strong>.</li>
+<li>Place an actuator, such as <strong>ND0056</strong>, on it.</li>
+<li>Draw a signal from the controller to the actuator.</li>
+</ol>
+<p>The actuator goes along when you move the valve.</p>
+<h2 id="instrument-loops">Instrument loops<a class="here" href="#instrument-loops" aria-label="Link to this part">#</a></h2>
+<p>Select the instruments that work together, right-click and choose <strong>Make instrument loop</strong>. A loop is
+not drawn. Find it in the <a href="lists.html#model-panel">Model panel</a>, where you can fill in its number.</p>
+<h2 id="drivers">Drivers<a class="here" href="#drivers" aria-label="Link to this part">#</a></h2>
+<p>Place a motor by its pump. Select the motor and then the pump, right-click and choose <strong>Connect driver</strong>.</p>
+<aside class="box note"><strong class="box-title">Note</strong><p>A pipe cannot go to an instrument, and the app says so if you try. Use the signal tool.</p>
+</aside>
+
+<nav class="turn" aria-label="Pages before and after"><a class="before" href="lines.html"><small>Before</small>Pipes</a><a class="after" href="properties.html"><small>Next</small>Properties and tags</a></nav>
+</main>
+<aside class="contents"><h2>On this page</h2><ul><li><a href="#attach-an-instrument">Attach an instrument</a></li><li><a href="#draw-a-signal">Draw a signal</a></li><li><a href="#see-what-it-is-connected-to">See what it is connected to</a></li><li><a href="#valves-with-an-actuator">Valves with an actuator</a></li><li><a href="#instrument-loops">Instrument loops</a></li><li><a href="#drivers">Drivers</a></li></ul></aside>
+</div>
+</body>
+</html>

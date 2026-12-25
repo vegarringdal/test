@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Files and saving - DEXPI Designer manual</title>
+<script>document.documentElement.dataset.theme = localStorage.getItem("dexpi-designer:theme") === "dark" ? "dark" : "light";</script>
+<link rel="stylesheet" href="manual.css">
+<script type="module" src="manual.js" data-theme-key="dexpi-designer:theme"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header>
+<button type="button" id="menu-button" aria-label="Pages" aria-expanded="false" aria-controls="menu">☰</button>
+<a class="name" href="index.html">DEXPI Designer <span>manual</span></a>
+<div class="search" role="search">
+<input type="search" id="search" placeholder="Search the manual" aria-label="Search the manual" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found">
+<kbd>/</kbd>
+<ol id="found" role="listbox" aria-label="Found" hidden></ol>
+</div>
+<button type="button" id="theme-button" aria-label="Switch between light and dark">◐</button>
+<a class="app" href="../index.html">Open the app</a>
+</header>
+<div class="page">
+<nav id="menu" aria-label="Pages of the manual"><h2>Start</h2><ul><li><a href="index.html">DEXPI Designer manual</a></li><li><a href="getting-started.html">Your first P&amp;ID</a></li><li><a href="tasks.html">How do I …?</a></li><li><a href="screen.html">The screen</a></li></ul>
+<h2>Draw</h2><ul><li><a href="items.html">Items and symbols</a></li><li><a href="lines.html">Pipes</a></li><li><a href="instruments.html">Instruments and signals</a></li><li><a href="properties.html">Properties and tags</a></li><li><a href="annotate.html">Notes, shapes and clouds</a></li><li><a href="sheet-setup.html">Paper, frame and title block</a></li></ul>
+<h2>Projects</h2><ul><li><a href="files.html" aria-current="page">Files and saving</a></li><li><a href="many-sheets.html">Many sheets</a></li><li><a href="lists.html">Lists, search and model</a></li><li><a href="export.html">Export and print</a></li></ul>
+<h2>Check</h2><ul><li><a href="checking.html">Check a drawing</a></li><li><a href="clean-up.html">Clean up</a></li><li><a href="review.html">Look closer and compare</a></li></ul>
+<h2>Profiles</h2><ul><li><a href="profiles.html">Design a profile</a></li><li><a href="control-diagrams.html">Control diagrams</a></li></ul>
+<h2>Reference</h2><ul><li><a href="shortcuts.html">Shortcuts</a></li><li><a href="checks.html">All checks</a></li><li><a href="symbols.html">Symbols of the DISC Profile</a></li><li><a href="dexpi.html">DEXPI in five minutes</a></li><li><a href="trouble.html">When something is wrong</a></li></ul></nav>
+<main id="main">
+<h1 id="files-and-saving">Files and saving</h1>
+<p>A project is a set of DEXPI files, one for each sheet and each profile. There is no other format to learn.</p>
+<h2 id="how-it-works">How it works<a class="here" href="#how-it-works" aria-label="Link to this part">#</a></h2>
+<ol>
+<li>What you draw is kept <strong>in your browser</strong> at once. Close the window and come back, and it is there.</li>
+<li>Your <strong>files</strong> change only when you save.</li>
+</ol>
+<p>So nothing is lost by a crash, and nothing in your files changes behind your back.</p>
+<aside class="box warning"><strong class="box-title">Watch out</strong><p>Clearing the data of your browser deletes what you have not saved to files. The app reminds you when much is unsaved.</p>
+</aside>
+<h2 id="start-a-project">Start a project<a class="here" href="#start-a-project" aria-label="Link to this part">#</a></h2>
+<p>Click <strong>New project</strong> on the start screen, or press <kbd>Ctrl</kbd><span class="plus">+</span><kbd>Alt</kbd><span class="plus">+</span><kbd>N</kbd>.</p>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:464px" data-w="464" data-h="392"><img src="images/new-project.webp" alt="The New project dialog" width="464" height="392" loading="lazy"></button><figcaption>The New project dialog</figcaption></figure>
+<p>Choose the profiles to draw with. You can add more later. <strong>DiscProfile</strong> has the symbols of the DISC
+standard, and <strong>ScdProfile</strong> the blocks for control diagrams.</p>
+<h2 id="open-files">Open files<a class="here" href="#open-files" aria-label="Link to this part">#</a></h2>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:1014px" data-w="1014" data-h="330"><img src="images/start.webp" alt="The start screen" width="1014" height="330" loading="lazy"><span class="mark" style="left:57.495%;top:36.667%;width:13.018%;height:9.091%"><span class="sign t">1</span></span><span class="mark" style="left:36.095%;top:36.667%;width:9.665%;height:9.091%"><span class="sign t">2</span></span><span class="mark" style="left:45.957%;top:36.667%;width:11.341%;height:9.091%"><span class="sign t">3</span></span></button><figcaption>The start screen</figcaption></figure>
+<ol class="legend">
+<li><strong>Open example</strong>: a project with DISC&#39;s sheets and a control diagram, to try things on</li>
+<li><strong>Open file</strong>: one or more DEXPI files (<code>.xml</code>), or a zipped project</li>
+<li><strong>Open folder</strong>: all DEXPI files in a folder, as one project</li>
+</ol>
+<p>You can also drop files on the window. With a project open they are added to it.</p>
+<ul>
+<li>DEXPI 2.0.0 and 2.0.1 work. Files of DEXPI 1.x (Proteus) do not.</li>
+<li>The DISC Profile a file was drawn with, 0.6.3 to 0.6.8, is added by itself.</li>
+<li>What the app does not understand in a file stays there, unchanged.</li>
+</ul>
+<h3 id="the-dexpi-version-of-a-sheet">The DEXPI version of a sheet<a class="here" href="#the-dexpi-version-of-a-sheet" aria-label="Link to this part">#</a></h3>
+<p>It is under Properties with nothing selected, as <strong>DEXPI version</strong>. Change it when somebody asks for the
+other one. When the files of a project differ, a button there gives all of them the same version.</p>
+<h2 id="save">Save<a class="here" href="#save" aria-label="Link to this part">#</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Saves</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><kbd>Ctrl</kbd><span class="plus">+</span><kbd>S</kbd></td>
+<td>The open sheet or profile</td>
+</tr>
+<tr>
+<td><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Shift</kbd><span class="plus">+</span><kbd>S</kbd></td>
+<td>Everything that changed</td>
+</tr>
+</tbody></table></div>
+<p>A dot in the Sheets panel marks what is not saved.</p>
+<p><strong>In Chrome and Edge</strong> the app writes to the files themselves. It asks for a place the first time, and
+your browser asks whether that is allowed. If another program changed a file since you opened it, the app asks before
+it replaces it.</p>
+<p><strong>In Firefox and Safari</strong> a web page cannot write to files. You get downloads there: one file, or a zip of the project.</p>
+<h2 id="what-is-in-the-folder">What is in the folder<a class="here" href="#what-is-in-the-folder" aria-label="Link to this part">#</a></h2>
+<ul>
+<li>One <code>.xml</code> file for each sheet and profile.</li>
+<li><code>dexpi-project.json</code>, with the order of the sheets, their places on the map, which are locked, and the like. The sheets work without it.</li>
+<li><code>images/</code>, if you have reference images.</li>
+</ul>
+<p>Other files in the folder are left alone.</p>
+<h2 id="projects-in-the-browser">Projects in the browser<a class="here" href="#projects-in-the-browser" aria-label="Link to this part">#</a></h2>
+<p><strong>Projects</strong> in the ribbon (<kbd>Ctrl</kbd><span class="plus">+</span><kbd>O</kbd>) lists all projects in this browser. Deleting one there does
+not delete your files. A project can be open in one tab at a time.</p>
+<h2 id="lock-a-sheet">Lock a sheet<a class="here" href="#lock-a-sheet" aria-label="Link to this part">#</a></h2>
+<p>Lock a sheet when it is issued, or when you only want to look. Click the open padlock under the drawing, or
+press <kbd>S</kbd> <span class="then">then</span> <kbd>K</kbd>. A profile is locked the same way, or by right-clicking it in the Sheets panel.</p>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:1330px" data-w="1330" data-h="670"><img src="images/locked.webp" alt="A locked sheet" width="1330" height="670" loading="lazy"><span class="mark" style="left:10.000%;top:14.179%;width:1.353%;height:2.687%"><span class="sign t">1</span></span><span class="mark" style="left:76.617%;top:95.672%;width:6.165%;height:3.881%"><span class="sign tl">2</span></span></button><figcaption>A locked sheet</figcaption></figure>
+<ol class="legend">
+<li>A padlock marks it in the list</li>
+<li><strong>Locked</strong>: click it to unlock</li>
+</ol>
+<ul>
+<li>You can look around, select, copy, compare, export and save.</li>
+<li><strong>Fix all</strong> and <strong>Replace all</strong> go past locked sheets, and tell you which.</li>
+<li>Some changes need both ends, such as a new number for a connector. If one of the sheets is locked, nothing
+is changed on either.</li>
+</ul>
+<aside class="box note"><strong class="box-title">Note</strong><p>The lock is only for this app, and anyone with the project can open it. It does not protect the file. It is
+kept in <code>dexpi-project.json</code>, so save the project to pass it on.</p>
+</aside>
+<h2 id="undo">Undo<a class="here" href="#undo" aria-label="Link to this part">#</a></h2>
+<p><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Z</kbd> and <kbd>Ctrl</kbd><span class="plus">+</span><kbd>Y</kbd> go back and forward, up to 500 steps since you opened the project.
+Adding and removing whole sheets cannot be undone, so the app asks first.</p>
+
+<nav class="turn" aria-label="Pages before and after"><a class="before" href="sheet-setup.html"><small>Before</small>Paper, frame and title block</a><a class="after" href="many-sheets.html"><small>Next</small>Many sheets</a></nav>
+</main>
+<aside class="contents"><h2>On this page</h2><ul><li><a href="#how-it-works">How it works</a></li><li><a href="#start-a-project">Start a project</a></li><li><a href="#open-files">Open files</a></li><li><a href="#save">Save</a></li><li><a href="#what-is-in-the-folder">What is in the folder</a></li><li><a href="#projects-in-the-browser">Projects in the browser</a></li><li><a href="#lock-a-sheet">Lock a sheet</a></li><li><a href="#undo">Undo</a></li></ul></aside>
+</div>
+</body>
+</html>

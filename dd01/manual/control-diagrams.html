@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Control diagrams - DEXPI Designer manual</title>
+<script>document.documentElement.dataset.theme = localStorage.getItem("dexpi-designer:theme") === "dark" ? "dark" : "light";</script>
+<link rel="stylesheet" href="manual.css">
+<script type="module" src="manual.js" data-theme-key="dexpi-designer:theme"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header>
+<button type="button" id="menu-button" aria-label="Pages" aria-expanded="false" aria-controls="menu">☰</button>
+<a class="name" href="index.html">DEXPI Designer <span>manual</span></a>
+<div class="search" role="search">
+<input type="search" id="search" placeholder="Search the manual" aria-label="Search the manual" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found">
+<kbd>/</kbd>
+<ol id="found" role="listbox" aria-label="Found" hidden></ol>
+</div>
+<button type="button" id="theme-button" aria-label="Switch between light and dark">◐</button>
+<a class="app" href="../index.html">Open the app</a>
+</header>
+<div class="page">
+<nav id="menu" aria-label="Pages of the manual"><h2>Start</h2><ul><li><a href="index.html">DEXPI Designer manual</a></li><li><a href="getting-started.html">Your first P&amp;ID</a></li><li><a href="tasks.html">How do I …?</a></li><li><a href="screen.html">The screen</a></li></ul>
+<h2>Draw</h2><ul><li><a href="items.html">Items and symbols</a></li><li><a href="lines.html">Pipes</a></li><li><a href="instruments.html">Instruments and signals</a></li><li><a href="properties.html">Properties and tags</a></li><li><a href="annotate.html">Notes, shapes and clouds</a></li><li><a href="sheet-setup.html">Paper, frame and title block</a></li></ul>
+<h2>Projects</h2><ul><li><a href="files.html">Files and saving</a></li><li><a href="many-sheets.html">Many sheets</a></li><li><a href="lists.html">Lists, search and model</a></li><li><a href="export.html">Export and print</a></li></ul>
+<h2>Check</h2><ul><li><a href="checking.html">Check a drawing</a></li><li><a href="clean-up.html">Clean up</a></li><li><a href="review.html">Look closer and compare</a></li></ul>
+<h2>Profiles</h2><ul><li><a href="profiles.html">Design a profile</a></li><li><a href="control-diagrams.html" aria-current="page">Control diagrams</a></li></ul>
+<h2>Reference</h2><ul><li><a href="shortcuts.html">Shortcuts</a></li><li><a href="checks.html">All checks</a></li><li><a href="symbols.html">Symbols of the DISC Profile</a></li><li><a href="dexpi.html">DEXPI in five minutes</a></li><li><a href="trouble.html">When something is wrong</a></li></ul></nav>
+<main id="main">
+<h1 id="control-diagrams">Control diagrams</h1>
+<p>A system control diagram (SCD) shows how measurements, controllers and valves work together. Here it is a
+sheet like any other, drawn with the <strong>SCD profile</strong>.</p>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:1014px" data-w="1014" data-h="664"><img src="images/control-diagram.webp" alt="A control diagram in the example project" width="1014" height="664" loading="lazy"></button><figcaption>A control diagram in the example project</figcaption></figure>
+<aside class="box note"><strong class="box-title">Note</strong><p>The logic of this example is made up. It only shows how such a sheet works.</p>
+</aside>
+<h2 id="start-one">Start one<a class="here" href="#start-one" aria-label="Link to this part">#</a></h2>
+<ol class="steps">
+<li>In the Sheets panel, choose the SCD profile under <strong>Add bundled</strong>.</li>
+<li>Press <kbd>Alt</kbd><span class="plus">+</span><kbd>N</kbd>, and tick only the SCD profile for the new sheet. It is then not checked against the rules for P&amp;IDs.</li>
+<li>Search the Symbols panel for a block, such as <code>CA</code>, and place it.</li>
+</ol>
+<p>The profile has function blocks, simple logic such as AND and OR, and parts for ventilation. The names of
+blocks and terminals follow IEC 63131.</p>
+<h2 id="connect-blocks">Connect blocks<a class="here" href="#connect-blocks" aria-label="Link to this part">#</a></h2>
+<p>Draw signals with <kbd>I</kbd>. Each block has <strong>terminals</strong>, which are its named inputs and outputs. A new signal takes the
+normal ones. To use others, select the signal and choose them under <strong>Terminals</strong> in Properties. Their
+names stand at the ends of the line.</p>
+<p>The app checks that terminals exist, that analogue goes to analogue, and that an input has only one signal.</p>
+<h2 id="back-to-the-pid">Back to the P&amp;ID<a class="here" href="#back-to-the-pid" aria-label="Link to this part">#</a></h2>
+<p>Give a block the same tag as the instrument on the P&amp;ID. <strong>Also on</strong> under Properties then leads from one to the other.</p>
+<h2 id="your-own-blocks">Your own blocks<a class="here" href="#your-own-blocks" aria-label="Link to this part">#</a></h2>
+<p>Terminals are part of the class in the profile. Open the profile, choose the class, and fill in <strong>Signal
+inputs</strong> and <strong>Signal outputs</strong>.</p>
+
+<nav class="turn" aria-label="Pages before and after"><a class="before" href="profiles.html"><small>Before</small>Design a profile</a><a class="after" href="shortcuts.html"><small>Next</small>Shortcuts</a></nav>
+</main>
+<aside class="contents"><h2>On this page</h2><ul><li><a href="#start-one">Start one</a></li><li><a href="#connect-blocks">Connect blocks</a></li><li><a href="#back-to-the-pid">Back to the P&amp;ID</a></li><li><a href="#your-own-blocks">Your own blocks</a></li></ul></aside>
+</div>
+</body>
+</html>

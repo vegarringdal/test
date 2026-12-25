@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pipes - DEXPI Designer manual</title>
+<script>document.documentElement.dataset.theme = localStorage.getItem("dexpi-designer:theme") === "dark" ? "dark" : "light";</script>
+<link rel="stylesheet" href="manual.css">
+<script type="module" src="manual.js" data-theme-key="dexpi-designer:theme"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header>
+<button type="button" id="menu-button" aria-label="Pages" aria-expanded="false" aria-controls="menu">☰</button>
+<a class="name" href="index.html">DEXPI Designer <span>manual</span></a>
+<div class="search" role="search">
+<input type="search" id="search" placeholder="Search the manual" aria-label="Search the manual" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found">
+<kbd>/</kbd>
+<ol id="found" role="listbox" aria-label="Found" hidden></ol>
+</div>
+<button type="button" id="theme-button" aria-label="Switch between light and dark">◐</button>
+<a class="app" href="../index.html">Open the app</a>
+</header>
+<div class="page">
+<nav id="menu" aria-label="Pages of the manual"><h2>Start</h2><ul><li><a href="index.html">DEXPI Designer manual</a></li><li><a href="getting-started.html">Your first P&amp;ID</a></li><li><a href="tasks.html">How do I …?</a></li><li><a href="screen.html">The screen</a></li></ul>
+<h2>Draw</h2><ul><li><a href="items.html">Items and symbols</a></li><li><a href="lines.html" aria-current="page">Pipes</a></li><li><a href="instruments.html">Instruments and signals</a></li><li><a href="properties.html">Properties and tags</a></li><li><a href="annotate.html">Notes, shapes and clouds</a></li><li><a href="sheet-setup.html">Paper, frame and title block</a></li></ul>
+<h2>Projects</h2><ul><li><a href="files.html">Files and saving</a></li><li><a href="many-sheets.html">Many sheets</a></li><li><a href="lists.html">Lists, search and model</a></li><li><a href="export.html">Export and print</a></li></ul>
+<h2>Check</h2><ul><li><a href="checking.html">Check a drawing</a></li><li><a href="clean-up.html">Clean up</a></li><li><a href="review.html">Look closer and compare</a></li></ul>
+<h2>Profiles</h2><ul><li><a href="profiles.html">Design a profile</a></li><li><a href="control-diagrams.html">Control diagrams</a></li></ul>
+<h2>Reference</h2><ul><li><a href="shortcuts.html">Shortcuts</a></li><li><a href="checks.html">All checks</a></li><li><a href="symbols.html">Symbols of the DISC Profile</a></li><li><a href="dexpi.html">DEXPI in five minutes</a></li><li><a href="trouble.html">When something is wrong</a></li></ul></nav>
+<main id="main">
+<h1 id="pipes">Pipes</h1>
+<h2 id="draw-a-pipe">Draw a pipe<a class="here" href="#draw-a-pipe" aria-label="Link to this part">#</a></h2>
+<ol class="steps">
+<li>Press <kbd>L</kbd>, or click <strong>Pipe</strong> in the ribbon.</li>
+<li>Click where the flow starts.</li>
+<li>Click where you want corners. For a simple route there is no need, as the app finds one.</li>
+<li>Click where the pipe ends.</li>
+</ol>
+<figure class="film"><video src="clips/draw-pipe.webm" poster="clips/draw-pipe.webp" muted loop playsinline controls preload="none" aria-label="Drawing two pipes"></video><figcaption>Drawing two pipes</figcaption></figure>
+<p>You can start and end on:</p>
+<ul>
+<li><strong>a connection point</strong>, or anywhere inside a valve or connector</li>
+<li><strong>equipment</strong>, which gets a nozzle. Click inside and the app chooses the side; click the edge to choose the place</li>
+<li><strong>another pipe</strong>, which makes a <a href="#branches">branch</a></li>
+<li><strong>empty paper</strong>. Double-click or press <kbd>Enter</kbd> to end there. The end stays open</li>
+</ul>
+<p><kbd>Esc</kbd> stops the pipe you are drawing.</p>
+<aside class="box tip"><strong class="box-title">Tip</strong><p>With the select tool you can also drag straight from an open connection point.</p>
+</aside>
+<h2 id="change-the-shape">Change the shape<a class="here" href="#change-the-shape" aria-label="Link to this part">#</a></h2>
+<p>You need no special tool. Select (<kbd>V</kbd>) does all of this:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Do this</th>
+<th>And this happens</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Drag a straight part</td>
+<td>It moves sideways</td>
+</tr>
+<tr>
+<td>Drag a corner</td>
+<td>Both sides follow</td>
+</tr>
+<tr>
+<td><kbd>Shift</kbd> and drag a part</td>
+<td>The pipe bends there</td>
+</tr>
+<tr>
+<td>Drag an end</td>
+<td>It lets go, and connects to where you drop it</td>
+</tr>
+<tr>
+<td><kbd>S</kbd> <span class="then">then</span> <kbd>L</kbd></td>
+<td>Takes out corners that are not needed</td>
+</tr>
+</tbody></table></div>
+<h2 id="the-menu-of-a-pipe">The menu of a pipe<a class="here" href="#the-menu-of-a-pipe" aria-label="Link to this part">#</a></h2>
+<p>Right-click a pipe for what you can do at that place.</p>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:366px" data-w="366" data-h="607"><img src="images/line-menu.webp" alt="The menu of a pipe" width="366" height="607" loading="lazy"></button><figcaption>The menu of a pipe</figcaption></figure>
+<ul>
+<li><strong>Add connection point</strong>: a place in the pipe to connect a branch later.</li>
+<li><strong>Break here</strong>: two pipes with open ends. <strong>Join pipes</strong> (<kbd>S</kbd> <span class="then">then</span> <kbd>J</kbd>) makes one again of two that are selected.</li>
+<li><strong>Bend here</strong> and <strong>Straighten</strong> change the shape.</li>
+<li><strong>Reverse flow</strong> and <strong>Line type…</strong> are described below.</li>
+</ul>
+<h2 id="branches">Branches<a class="here" href="#branches" aria-label="Link to this part">#</a></h2>
+<p>Start or end a pipe on another pipe, and a tee is put in. Drag the branch along the pipe to move the
+tee. Delete the branch and the pipe is whole again.</p>
+<p>If you draw to a connection point that is in use, the app puts a tee between the item and the pipe
+that was there.</p>
+<h2 id="flow">Flow<a class="here" href="#flow" aria-label="Link to this part">#</a></h2>
+<p>A pipe flows the way you draw it. <kbd>S</kbd> <span class="then">then</span> <kbd>F</kbd> turns the flow of the whole segment around, with its flow
+arrows. Check valves do not turn, so look at them. A pipe with an off-page connector cannot be turned,
+as the connector only goes one way.</p>
+<p>Place flow arrows and slope marks from <strong>Marks on pipes</strong> in the Symbols panel. They stay with the pipe.</p>
+<h2 id="line-types">Line types<a class="here" href="#line-types" aria-label="Link to this part">#</a></h2>
+<p>Choose the type under the drawing while you draw, or right-click a pipe and choose <strong>Line type…</strong>.</p>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:257px" data-w="257" data-h="275"><img src="images/line-types.webp" alt="Line types for pipes in the DISC Profile" width="257" height="275" loading="lazy"></button><figcaption>Line types for pipes in the DISC Profile</figcaption></figure>
+<p>The type goes for the whole segment, which is everything between two branches or changes of line data.
+Without a profile that has line types, there are none to choose from.</p>
+<h2 id="pipelines-and-segments">Pipelines and segments<a class="here" href="#pipelines-and-segments" aria-label="Link to this part">#</a></h2>
+<p>A <strong>pipeline</strong> carries the line number and the piping class. It has one or more <strong>segments</strong>, and each
+segment has pipes and the items in them. Select a pipe, and Properties shows all three. Fill in the
+line number once, on the pipeline.</p>
+<p>To give a pipeline its number on the drawing, place a label from the Symbols panel on the pipe, such as <strong>ND0040</strong>.</p>
+<h2 id="heat-tracing">Heat tracing<a class="here" href="#heat-tracing" aria-label="Link to this part">#</a></h2>
+<p>Select a pipe, or an item in one, and open <strong>Heat tracing</strong> under Properties.</p>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:372px" data-w="372" data-h="330"><img src="images/heat-tracing.webp" alt="Heat tracing of a pipeline" width="372" height="330" loading="lazy"></button><figcaption>Heat tracing of a pipeline</figcaption></figure>
+<p>What you set on a pipeline goes for everything in it that says nothing else. Give the heat trace a
+<strong>name</strong>, and everything with that name belongs together, on all sheets. Traced pipes are drawn with a
+line beside them.</p>
+<h2 id="lines-that-cross">Lines that cross<a class="here" href="#lines-that-cross" aria-label="Link to this part">#</a></h2>
+<p>Turn on <strong>Gaps where lines cross</strong> in Settings, or press <kbd>Z</kbd> <span class="then">then</span> <kbd>G</kbd>. One of two crossing lines then opens,
+so that nobody takes it for a connection. This shows on the screen and in PDF and SVG. The DEXPI file stays the same.</p>
+
+<nav class="turn" aria-label="Pages before and after"><a class="before" href="items.html"><small>Before</small>Items and symbols</a><a class="after" href="instruments.html"><small>Next</small>Instruments and signals</a></nav>
+</main>
+<aside class="contents"><h2>On this page</h2><ul><li><a href="#draw-a-pipe">Draw a pipe</a></li><li><a href="#change-the-shape">Change the shape</a></li><li><a href="#the-menu-of-a-pipe">The menu of a pipe</a></li><li><a href="#branches">Branches</a></li><li><a href="#flow">Flow</a></li><li><a href="#line-types">Line types</a></li><li><a href="#pipelines-and-segments">Pipelines and segments</a></li><li><a href="#heat-tracing">Heat tracing</a></li><li><a href="#lines-that-cross">Lines that cross</a></li></ul></aside>
+</div>
+</body>
+</html>

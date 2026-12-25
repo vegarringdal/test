@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clean up - DEXPI Designer manual</title>
+<script>document.documentElement.dataset.theme = localStorage.getItem("dexpi-designer:theme") === "dark" ? "dark" : "light";</script>
+<link rel="stylesheet" href="manual.css">
+<script type="module" src="manual.js" data-theme-key="dexpi-designer:theme"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header>
+<button type="button" id="menu-button" aria-label="Pages" aria-expanded="false" aria-controls="menu">☰</button>
+<a class="name" href="index.html">DEXPI Designer <span>manual</span></a>
+<div class="search" role="search">
+<input type="search" id="search" placeholder="Search the manual" aria-label="Search the manual" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found">
+<kbd>/</kbd>
+<ol id="found" role="listbox" aria-label="Found" hidden></ol>
+</div>
+<button type="button" id="theme-button" aria-label="Switch between light and dark">◐</button>
+<a class="app" href="../index.html">Open the app</a>
+</header>
+<div class="page">
+<nav id="menu" aria-label="Pages of the manual"><h2>Start</h2><ul><li><a href="index.html">DEXPI Designer manual</a></li><li><a href="getting-started.html">Your first P&amp;ID</a></li><li><a href="tasks.html">How do I …?</a></li><li><a href="screen.html">The screen</a></li></ul>
+<h2>Draw</h2><ul><li><a href="items.html">Items and symbols</a></li><li><a href="lines.html">Pipes</a></li><li><a href="instruments.html">Instruments and signals</a></li><li><a href="properties.html">Properties and tags</a></li><li><a href="annotate.html">Notes, shapes and clouds</a></li><li><a href="sheet-setup.html">Paper, frame and title block</a></li></ul>
+<h2>Projects</h2><ul><li><a href="files.html">Files and saving</a></li><li><a href="many-sheets.html">Many sheets</a></li><li><a href="lists.html">Lists, search and model</a></li><li><a href="export.html">Export and print</a></li></ul>
+<h2>Check</h2><ul><li><a href="checking.html">Check a drawing</a></li><li><a href="clean-up.html" aria-current="page">Clean up</a></li><li><a href="review.html">Look closer and compare</a></li></ul>
+<h2>Profiles</h2><ul><li><a href="profiles.html">Design a profile</a></li><li><a href="control-diagrams.html">Control diagrams</a></li></ul>
+<h2>Reference</h2><ul><li><a href="shortcuts.html">Shortcuts</a></li><li><a href="checks.html">All checks</a></li><li><a href="symbols.html">Symbols of the DISC Profile</a></li><li><a href="dexpi.html">DEXPI in five minutes</a></li><li><a href="trouble.html">When something is wrong</a></li></ul></nav>
+<main id="main">
+<h1 id="clean-up">Clean up</h1>
+<p>Other programs and other people leave things in drawings that look right and are not: lines that do not
+quite meet, texts that only look like tags. The <strong>Clean up</strong> panel (<kbd>P</kbd> <span class="then">then</span> <kbd>C</kbd>) finds them on all
+sheets, and puts most of them right.</p>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:1014px" data-w="1014" data-h="206"><img src="images/clean-up.webp" alt="The Clean up panel" width="1014" height="206" loading="lazy"><span class="mark" style="left:90.631%;top:23.301%;width:7.199%;height:12.621%"><span class="sign tl">1</span></span><span class="mark" style="left:92.012%;top:10.194%;width:7.396%;height:12.621%"><span class="sign tl">2</span></span></button><figcaption>The Clean up panel</figcaption></figure>
+<ol class="legend">
+<li>Put all of one kind right</li>
+<li>Put everything right that is safe</li>
+</ol>
+<ol class="steps">
+<li>Open a kind, and click a place. The sheet goes there and marks it in amber.</li>
+<li>Click <strong>Fix</strong> for that one, or <strong>Fix these</strong> for the kind.</li>
+<li>Not happy? One <kbd>Ctrl</kbd><span class="plus">+</span><kbd>Z</kbd> takes back the whole click.</li>
+</ol>
+<aside class="box tip"><strong class="box-title">Tip</strong><p>Try <strong>Fix all</strong> on a drawing you just opened. It leaves out everything that deletes something or changes a permanent id.</p>
+</aside>
+<h2 id="what-it-finds">What it finds<a class="here" href="#what-it-finds" aria-label="Link to this part">#</a></h2>
+<p>In <strong>Fix all</strong>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>What</th>
+<th>What the fix does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Ids used twice</td>
+<td>Gives all but the first a new id</td>
+</tr>
+<tr>
+<td>Lines drawn back to front</td>
+<td>Turns the drawn line, so that it goes the way the data says</td>
+</tr>
+<tr>
+<td>Lines to instruments that are not connected</td>
+<td>Connects them in the data as well</td>
+</tr>
+<tr>
+<td>Instruments that are not attached</td>
+<td>Attaches them to what they sit on</td>
+</tr>
+<tr>
+<td>Pipes that are only drawn</td>
+<td>Puts a real pipe in the place of the line</td>
+</tr>
+<tr>
+<td>Ends that almost meet</td>
+<td>Connects them</td>
+</tr>
+<tr>
+<td>Items a little off the grid</td>
+<td>Moves them there, with all that is in line with them</td>
+</tr>
+<tr>
+<td>Crooked lines</td>
+<td>Straightens slants and steps of up to 2 mm</td>
+</tr>
+<tr>
+<td>Values with a space too much</td>
+<td>Takes away spaces before and after a value</td>
+</tr>
+<tr>
+<td>Tags that do not follow their item</td>
+<td>Makes the loose text a label of the item</td>
+</tr>
+<tr>
+<td>Missing permanent ids</td>
+<td>Gives them one</td>
+</tr>
+</tbody></table></div>
+<p>Only when you ask for it, by kind:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>What</th>
+<th>What the fix does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Permanent ids used twice</td>
+<td>Gives the second one a new id</td>
+</tr>
+<tr>
+<td>Tags that are only typed</td>
+<td>Gives the item the tag that stands beside it</td>
+</tr>
+<tr>
+<td>Sizes written in different ways</td>
+<td>Writes 14″ and 1400 the same way</td>
+</tr>
+<tr>
+<td>Sizes that differ from the pipeline</td>
+<td>Nothing. Nobody but you knows which one is right</td>
+</tr>
+<tr>
+<td>Drawn twice on the same spot</td>
+<td>Deletes the one that is not connected</td>
+</tr>
+<tr>
+<td>Leftovers</td>
+<td>Deletes tees without a branch and pipelines without content</td>
+</tr>
+<tr>
+<td>Links to nothing</td>
+<td>Removes the link</td>
+</tr>
+</tbody></table></div>
+<p>Dimmed places cannot be put right by the app. Rest the pointer on one to read why.</p>
+<h2 id="a-drawing-from-another-program">A drawing from another program<a class="here" href="#a-drawing-from-another-program" aria-label="Link to this part">#</a></h2>
+<p>A good order is:</p>
+<ol class="steps">
+<li>Open the file and look at the <strong>Clean up</strong> panel.</li>
+<li>Click through the places of each kind, so you know what will happen.</li>
+<li>Click <strong>Fix all</strong>, and then go through the kinds that are left.</li>
+<li>Look at the red circles and the <a href="checking.html">Problems</a> panel for the rest.</li>
+<li><a href="review.html#compare-two-versions">Compare</a> with the saved file to see everything that changed.</li>
+<li>Save.</li>
+</ol>
+
+<nav class="turn" aria-label="Pages before and after"><a class="before" href="checking.html"><small>Before</small>Check a drawing</a><a class="after" href="review.html"><small>Next</small>Look closer and compare</a></nav>
+</main>
+<aside class="contents"><h2>On this page</h2><ul><li><a href="#what-it-finds">What it finds</a></li><li><a href="#a-drawing-from-another-program">A drawing from another program</a></li></ul></aside>
+</div>
+</body>
+</html>

@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All checks - DEXPI Designer manual</title>
+<script>document.documentElement.dataset.theme = localStorage.getItem("dexpi-designer:theme") === "dark" ? "dark" : "light";</script>
+<link rel="stylesheet" href="manual.css">
+<script type="module" src="manual.js" data-theme-key="dexpi-designer:theme"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header>
+<button type="button" id="menu-button" aria-label="Pages" aria-expanded="false" aria-controls="menu">☰</button>
+<a class="name" href="index.html">DEXPI Designer <span>manual</span></a>
+<div class="search" role="search">
+<input type="search" id="search" placeholder="Search the manual" aria-label="Search the manual" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found">
+<kbd>/</kbd>
+<ol id="found" role="listbox" aria-label="Found" hidden></ol>
+</div>
+<button type="button" id="theme-button" aria-label="Switch between light and dark">◐</button>
+<a class="app" href="../index.html">Open the app</a>
+</header>
+<div class="page">
+<nav id="menu" aria-label="Pages of the manual"><h2>Start</h2><ul><li><a href="index.html">DEXPI Designer manual</a></li><li><a href="getting-started.html">Your first P&amp;ID</a></li><li><a href="tasks.html">How do I …?</a></li><li><a href="screen.html">The screen</a></li></ul>
+<h2>Draw</h2><ul><li><a href="items.html">Items and symbols</a></li><li><a href="lines.html">Pipes</a></li><li><a href="instruments.html">Instruments and signals</a></li><li><a href="properties.html">Properties and tags</a></li><li><a href="annotate.html">Notes, shapes and clouds</a></li><li><a href="sheet-setup.html">Paper, frame and title block</a></li></ul>
+<h2>Projects</h2><ul><li><a href="files.html">Files and saving</a></li><li><a href="many-sheets.html">Many sheets</a></li><li><a href="lists.html">Lists, search and model</a></li><li><a href="export.html">Export and print</a></li></ul>
+<h2>Check</h2><ul><li><a href="checking.html">Check a drawing</a></li><li><a href="clean-up.html">Clean up</a></li><li><a href="review.html">Look closer and compare</a></li></ul>
+<h2>Profiles</h2><ul><li><a href="profiles.html">Design a profile</a></li><li><a href="control-diagrams.html">Control diagrams</a></li></ul>
+<h2>Reference</h2><ul><li><a href="shortcuts.html">Shortcuts</a></li><li><a href="checks.html" aria-current="page">All checks</a></li><li><a href="symbols.html">Symbols of the DISC Profile</a></li><li><a href="dexpi.html">DEXPI in five minutes</a></li><li><a href="trouble.html">When something is wrong</a></li></ul></nav>
+<main id="main">
+<h1 id="all-checks">All checks</h1>
+<p>Every check in the <a href="checking.html">Problems</a> panel, with what it means and what to do. The question mark in
+the panel leads here.</p>
+<h2 id="connections">Connections<a class="here" href="#connections" aria-label="Link to this part">#</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Name</th>
+<th>What it means</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody><tr id="con-001"><td><code>CON-001</code></td>
+<td>Unconnected flow items</td>
+<td>A pipe has an end that goes nowhere</td>
+<td>Drag the end to what it belongs to. If the line really ends there, leave it</td>
+</tr>
+<tr id="con-002"><td><code>CON-002</code></td>
+<td>Orphaned piping nodes</td>
+<td>An item has a connection point that no pipe uses</td>
+<td>Connect a pipe, or leave it if it is a spare</td>
+</tr>
+<tr id="con-003"><td><code>CON-003</code></td>
+<td>Unconnected nozzles</td>
+<td>A nozzle has no pipe</td>
+<td>Connect it, or leave it if it is a spare</td>
+</tr>
+<tr id="con-004"><td><code>CON-004</code></td>
+<td>Nominal diameter mismatch</td>
+<td>Two things that are connected have different sizes</td>
+<td>Correct the wrong size, or place a reducer</td>
+</tr>
+<tr id="con-005"><td><code>CON-005</code></td>
+<td>Piping class change without property break</td>
+<td>The piping class changes along the pipe, and nothing shows where</td>
+<td>Place a <a href="annotate.html#property-breaks">property break</a></td>
+</tr>
+<tr id="con-006"><td><code>CON-006</code></td>
+<td>Ends that almost meet</td>
+<td>Two ends lie close together, but are not connected</td>
+<td><a href="checking.html#quick-fixes">Quick fix</a>, or <strong>Connect all</strong></td>
+</tr>
+<tr id="con-007"><td><code>CON-007</code></td>
+<td>Lines to instruments that are not connected</td>
+<td>A line goes to an instrument on the drawing only</td>
+<td>Quick fix, or <strong>Connect all</strong></td>
+</tr>
+<tr id="con-008"><td><code>CON-008</code></td>
+<td>Instruments that sit on something without being attached</td>
+<td>It looks attached, but the data does not say so</td>
+<td>Quick fix, or select it and press <kbd>S</kbd> <span class="then">then</span> <kbd>T</kbd></td>
+</tr>
+</tbody></table></div>
+<h2 id="the-whole-project">The whole project<a class="here" href="#the-whole-project" aria-label="Link to this part">#</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Name</th>
+<th>What it means</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody><tr id="prj-001"><td><code>PRJ-001</code></td>
+<td>Off-page connectors without other end</td>
+<td>A connector does not say where it leads, or its other end is missing</td>
+<td><a href="many-sheets.html#continue-a-line-on-another-sheet">Continue the line</a>, or choose the other end under Properties</td>
+</tr>
+<tr id="prj-002"><td><code>PRJ-002</code></td>
+<td>Drawing numbers used twice</td>
+<td>Two sheets have the same number, so connectors do not know which one is meant</td>
+<td>Change one of them</td>
+</tr>
+<tr id="prj-003"><td><code>PRJ-003</code></td>
+<td>Persistent identifiers used twice</td>
+<td>Two different objects have the same permanent id</td>
+<td>Put it right in <a href="clean-up.html">Clean up</a></td>
+</tr>
+<tr id="prj-004"><td><code>PRJ-004</code></td>
+<td>Equipment tags used twice</td>
+<td>Two items have the same tag</td>
+<td>Change one of them</td>
+</tr>
+<tr id="prj-005"><td><code>PRJ-005</code></td>
+<td>Line data differs between two sheets</td>
+<td>The line has other data on the other side of a connector</td>
+<td>Select the connector, and copy the values that are right</td>
+</tr>
+</tbody></table></div>
+<h2 id="delivery">Delivery<a class="here" href="#delivery" aria-label="Link to this part">#</a></h2>
+<p>These come from DISC&#39;s requirements for sheets that are handed over. They are checked when the DISC Profile is used.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Name</th>
+<th>What it means</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody><tr id="dlv-001"><td><code>DLV-001</code></td>
+<td>Missing permanent ids</td>
+<td>Objects have no id that stays the same between deliveries</td>
+<td>Click <strong>Add ids</strong></td>
+</tr>
+<tr id="dlv-002"><td><code>DLV-002</code></td>
+<td>Values missing for delivery</td>
+<td>A required property is empty</td>
+<td>Click each one and fill it in. The <a href="lists.html">lists</a> are quicker for many</td>
+</tr>
+<tr id="dlv-003"><td><code>DLV-003</code></td>
+<td>Objects missing for delivery</td>
+<td>The sheet lacks something every delivery has, such as the plant data</td>
+<td>Add it under <strong>Not on the drawing</strong>, with nothing selected</td>
+</tr>
+</tbody></table></div>
+<h2 id="what-the-profile-allows">What the profile allows<a class="here" href="#what-the-profile-allows" aria-label="Link to this part">#</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Name</th>
+<th>What it means</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody><tr id="prf-001"><td><code>PRF-001</code></td>
+<td>Classes the profile does not allow</td>
+<td>An object is of a class that the profile leaves out</td>
+<td>Choose another symbol, or allow it if the profile is yours</td>
+</tr>
+<tr id="prf-002"><td><code>PRF-002</code></td>
+<td>Properties the profile does not allow</td>
+<td>A property is filled in that this class may not have</td>
+<td>Remove it, or leave it if you need it</td>
+</tr>
+<tr id="prf-003"><td><code>PRF-003</code></td>
+<td>Properties with too few or too many values</td>
+<td>The profile sets a limit, such as &quot;must have a tag&quot;</td>
+<td>Fill it in, or remove what is too much</td>
+</tr>
+<tr id="prf-004"><td><code>PRF-004</code></td>
+<td>Symbols turned or resized against the profile</td>
+<td>The profile does not let this symbol be turned, mirrored or resized</td>
+<td>Put it back under <strong>Properties</strong>, <strong>Symbol</strong></td>
+</tr>
+</tbody></table></div>
+<h2 id="signals-between-terminals">Signals between terminals<a class="here" href="#signals-between-terminals" aria-label="Link to this part">#</a></h2>
+<p>For <a href="control-diagrams.html">control diagrams</a>.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Name</th>
+<th>What it means</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody><tr id="sig-001"><td><code>SIG-001</code></td>
+<td>Signals without a terminal</td>
+<td>A signal does not say which input or output it uses</td>
+<td>Choose one under <strong>Terminals</strong></td>
+</tr>
+<tr id="sig-002"><td><code>SIG-002</code></td>
+<td>Terminals that do not exist</td>
+<td>The block has no terminal with that name</td>
+<td>Choose another one</td>
+</tr>
+<tr id="sig-003"><td><code>SIG-003</code></td>
+<td>Signals between terminals that do not fit</td>
+<td>For example, analogue to binary</td>
+<td>Choose other terminals, or put a block in between</td>
+</tr>
+<tr id="sig-004"><td><code>SIG-004</code></td>
+<td>Inputs with more than one signal</td>
+<td>Two signals go to one input</td>
+<td>Put a block in between, such as OR</td>
+</tr>
+</tbody></table></div>
+<h2 id="the-profile-itself">The profile itself<a class="here" href="#the-profile-itself" aria-label="Link to this part">#</a></h2>
+<p>Faults in the design of a <a href="profiles.html">profile</a>.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Name</th>
+<th>What it means</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody><tr id="pro-001"><td><code>PRO-001</code></td>
+<td>Names that cannot be used</td>
+<td>A name has a space or a sign that DEXPI does not allow</td>
+<td>Use letters, digits and underscores, and start with a letter</td>
+</tr>
+<tr id="pro-002"><td><code>PRO-002</code></td>
+<td>Names used twice</td>
+<td>Two things of the same kind have one name</td>
+<td>Rename one</td>
+</tr>
+<tr id="pro-003"><td><code>PRO-003</code></td>
+<td>Symbols for a class that does not exist</td>
+<td>The symbol stands for a class nobody has</td>
+<td>Choose another under <strong>Stands for</strong></td>
+</tr>
+<tr id="pro-004"><td><code>PRO-004</code></td>
+<td>Symbols without a drawing</td>
+<td>There is nothing to see when it is placed</td>
+<td>Draw it, or delete the symbol</td>
+</tr>
+<tr id="pro-005"><td><code>PRO-005</code></td>
+<td>Symbols whose size does not fit the drawing</td>
+<td>The size the profile gives is not the size of what is drawn</td>
+<td>Click <strong>Fit size</strong></td>
+</tr>
+<tr id="pro-006"><td><code>PRO-006</code></td>
+<td>Connection points off the grid</td>
+<td>Pipes to this symbol will not line up with others</td>
+<td>Move the point to a whole millimetre</td>
+</tr>
+<tr id="pro-007"><td><code>PRO-007</code></td>
+<td>Variants that are never used</td>
+<td>The condition can never be true, or another variant comes first</td>
+<td>Change <strong>Drawn when</strong>, or delete the variant</td>
+</tr>
+<tr id="pro-008"><td><code>PRO-008</code></td>
+<td>Labels that show an unknown property</td>
+<td>The label asks for a property the class does not have</td>
+<td>Choose another property in the label</td>
+</tr>
+<tr id="pro-009"><td><code>PRO-009</code></td>
+<td>Classes based on something that does not exist</td>
+<td>The class it builds on is missing</td>
+<td>Choose another under <strong>Based on</strong></td>
+</tr>
+<tr id="pro-010"><td><code>PRO-010</code></td>
+<td>Properties of an unknown type</td>
+<td>The type of a property is missing</td>
+<td>Choose another type</td>
+</tr>
+<tr id="pro-011"><td><code>PRO-011</code></td>
+<td>Rules that name something that does not exist</td>
+<td>A rule is about a class or property that is gone</td>
+<td>Change or delete the rule</td>
+</tr>
+</tbody></table></div>
+<h2 id="dexpis-own-rules">DEXPI&#39;s own rules<a class="here" href="#dexpis-own-rules" aria-label="Link to this part">#</a></h2>
+<p>You seldom see these in what you drew here. They tell what is wrong in files from other programs.</p>
+<h3 id="values-and-classes">Values and classes<a class="here" href="#values-and-classes" aria-label="Link to this part">#</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Name</th>
+<th>What it means</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody><tr id="mdl-000"><td><code>MDL-000</code></td>
+<td>Model version not available</td>
+<td>The file uses a DEXPI version the app does not know, so it is checked against the newest it has</td>
+<td>Nothing. Take the other checks with some care</td>
+</tr>
+<tr id="mdl-001"><td><code>MDL-001</code></td>
+<td>Unknown class</td>
+<td>DEXPI has no class with this name</td>
+<td>Replace the object by one of the right class</td>
+</tr>
+<tr id="mdl-002"><td><code>MDL-002</code></td>
+<td>Unknown attribute</td>
+<td>The class has no property with this name</td>
+<td>Move the value to the right property</td>
+</tr>
+<tr id="mdl-003"><td><code>MDL-003</code></td>
+<td>Missing required property</td>
+<td>DEXPI itself requires this value</td>
+<td>Fill it in</td>
+</tr>
+<tr id="mdl-004"><td><code>MDL-004</code></td>
+<td>Invalid enumeration value</td>
+<td>The value is not one of the choices</td>
+<td>Choose one from the list</td>
+</tr>
+<tr id="mdl-005"><td><code>MDL-005</code></td>
+<td>Unknown reference property</td>
+<td>The class has no link with this name</td>
+<td>Ask those who made the file</td>
+</tr>
+<tr id="mdl-006"><td><code>MDL-006</code></td>
+<td>Cardinality violation</td>
+<td>There are more values than DEXPI allows</td>
+<td>Remove those that are too much</td>
+</tr>
+<tr id="mdl-007"><td><code>MDL-007</code></td>
+<td>Reference target class mismatch</td>
+<td>A link goes to the wrong kind of object</td>
+<td>Connect it to the right one</td>
+</tr>
+<tr id="mdl-008"><td><code>MDL-008</code></td>
+<td>Unknown component property</td>
+<td>An object has a part it cannot have</td>
+<td>Ask those who made the file</td>
+</tr>
+<tr id="mdl-009"><td><code>MDL-009</code></td>
+<td>Abstract class instantiated</td>
+<td>The class is only a base for others, such as &quot;valve&quot; without saying which</td>
+<td>Choose a symbol of a real class</td>
+</tr>
+<tr id="mdl-010"><td><code>MDL-010</code></td>
+<td>Class not in selected DISC profile</td>
+<td>This version of the DISC Profile does not have the class</td>
+<td>Use the version that the sheet was drawn with</td>
+</tr>
+<tr id="mdl-011"><td><code>MDL-011</code></td>
+<td>Value in the wrong form</td>
+<td>For example, a word where a number belongs</td>
+<td>Write it again</td>
+</tr>
+</tbody></table></div>
+<h3 id="ids-and-links">Ids and links<a class="here" href="#ids-and-links" aria-label="Link to this part">#</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Name</th>
+<th>What it means</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody><tr id="sch-001"><td><code>SCH-001</code></td>
+<td>Duplicate object ids</td>
+<td>Two objects have the same id in one file</td>
+<td><a href="clean-up.html">Clean up</a> gives the second a new one</td>
+</tr>
+<tr id="sch-002"><td><code>SCH-002</code></td>
+<td>Dangling references</td>
+<td>A link goes to something that is not in the file</td>
+<td><a href="clean-up.html">Clean up</a> removes the link</td>
+</tr>
+<tr id="sch-003"><td><code>SCH-003</code></td>
+<td>Invalid object id syntax</td>
+<td>The id has signs that XML does not allow</td>
+<td>Ask those who made the file</td>
+</tr>
+<tr id="sch-004"><td><code>SCH-004</code></td>
+<td>Invalid reference syntax</td>
+<td>A link is not written the way DEXPI says</td>
+<td>Ask those who made the file</td>
+</tr>
+</tbody></table></div>
+<h3 id="drawing-and-texts">Drawing and texts<a class="here" href="#drawing-and-texts" aria-label="Link to this part">#</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Name</th>
+<th>What it means</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody><tr id="gfx-001"><td><code>GFX-001</code></td>
+<td>Unknown catalogue shapes</td>
+<td>A symbol is not in the file or in any profile of the project, so it is not drawn</td>
+<td>Import the profile it comes from</td>
+</tr>
+<tr id="gfx-002"><td><code>GFX-002</code></td>
+<td>Undrawable connector lines</td>
+<td>A line has fewer than two points</td>
+<td>Draw it again</td>
+</tr>
+<tr id="gfx-003"><td><code>GFX-003</code></td>
+<td>Missing diagram extent</td>
+<td>The file does not say how large the paper is</td>
+<td>Set the <a href="sheet-setup.html#paper-size">paper size</a></td>
+</tr>
+<tr id="meta-002"><td><code>META-002</code></td>
+<td>Invalid template attribute references</td>
+<td>A label asks for a property that is not there, so it stays empty</td>
+<td>Choose another symbol, or correct the label in the profile</td>
+</tr>
+<tr id="meta-003"><td><code>META-003</code></td>
+<td>Profile version mismatch</td>
+<td>The sheet was drawn with another version of the profile than the project has</td>
+<td>Use the version the sheet names, or see <a href="profiles.html#compare-two-versions">compare two versions</a> for what differs</td>
+</tr>
+</tbody></table></div>
+
+<nav class="turn" aria-label="Pages before and after"><a class="before" href="shortcuts.html"><small>Before</small>Shortcuts</a><a class="after" href="symbols.html"><small>Next</small>Symbols of the DISC Profile</a></nav>
+</main>
+<aside class="contents"><h2>On this page</h2><ul><li><a href="#connections">Connections</a></li><li><a href="#the-whole-project">The whole project</a></li><li><a href="#delivery">Delivery</a></li><li><a href="#what-the-profile-allows">What the profile allows</a></li><li><a href="#signals-between-terminals">Signals between terminals</a></li><li><a href="#the-profile-itself">The profile itself</a></li><li><a href="#dexpis-own-rules">DEXPI&#39;s own rules</a></li></ul></aside>
+</div>
+</body>
+</html>

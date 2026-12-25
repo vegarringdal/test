@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="12mm" height="12mm" viewBox="-6 -6 12 12">
+  <rect x="-6" y="-6" width="12" height="12" fill="white"/>
+  <ellipse transform="translate(0,0) rotate(0)" rx="1" ry="1" fill="rgb(0,0,0)" stroke="rgb(0,0,0)" stroke-width="0.25" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

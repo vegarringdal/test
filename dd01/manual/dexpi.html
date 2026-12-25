@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DEXPI in five minutes - DEXPI Designer manual</title>
+<script>document.documentElement.dataset.theme = localStorage.getItem("dexpi-designer:theme") === "dark" ? "dark" : "light";</script>
+<link rel="stylesheet" href="manual.css">
+<script type="module" src="manual.js" data-theme-key="dexpi-designer:theme"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header>
+<button type="button" id="menu-button" aria-label="Pages" aria-expanded="false" aria-controls="menu">☰</button>
+<a class="name" href="index.html">DEXPI Designer <span>manual</span></a>
+<div class="search" role="search">
+<input type="search" id="search" placeholder="Search the manual" aria-label="Search the manual" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found">
+<kbd>/</kbd>
+<ol id="found" role="listbox" aria-label="Found" hidden></ol>
+</div>
+<button type="button" id="theme-button" aria-label="Switch between light and dark">◐</button>
+<a class="app" href="../index.html">Open the app</a>
+</header>
+<div class="page">
+<nav id="menu" aria-label="Pages of the manual"><h2>Start</h2><ul><li><a href="index.html">DEXPI Designer manual</a></li><li><a href="getting-started.html">Your first P&amp;ID</a></li><li><a href="tasks.html">How do I …?</a></li><li><a href="screen.html">The screen</a></li></ul>
+<h2>Draw</h2><ul><li><a href="items.html">Items and symbols</a></li><li><a href="lines.html">Pipes</a></li><li><a href="instruments.html">Instruments and signals</a></li><li><a href="properties.html">Properties and tags</a></li><li><a href="annotate.html">Notes, shapes and clouds</a></li><li><a href="sheet-setup.html">Paper, frame and title block</a></li></ul>
+<h2>Projects</h2><ul><li><a href="files.html">Files and saving</a></li><li><a href="many-sheets.html">Many sheets</a></li><li><a href="lists.html">Lists, search and model</a></li><li><a href="export.html">Export and print</a></li></ul>
+<h2>Check</h2><ul><li><a href="checking.html">Check a drawing</a></li><li><a href="clean-up.html">Clean up</a></li><li><a href="review.html">Look closer and compare</a></li></ul>
+<h2>Profiles</h2><ul><li><a href="profiles.html">Design a profile</a></li><li><a href="control-diagrams.html">Control diagrams</a></li></ul>
+<h2>Reference</h2><ul><li><a href="shortcuts.html">Shortcuts</a></li><li><a href="checks.html">All checks</a></li><li><a href="symbols.html">Symbols of the DISC Profile</a></li><li><a href="dexpi.html" aria-current="page">DEXPI in five minutes</a></li><li><a href="trouble.html">When something is wrong</a></li></ul></nav>
+<main id="main">
+<h1 id="dexpi-in-five-minutes">DEXPI in five minutes</h1>
+<p>DEXPI is an open standard for P&amp;IDs as data. An ordinary drawing says &quot;here is a circle with two
+lines&quot;. A DEXPI file says &quot;here is centrifugal pump 20PA001, and this pipe comes from vessel 20VA001&quot;.</p>
+<p>So one program can draw it, another can make a line list, and a third can check it.</p>
+<h2 id="two-things-in-one-file">Two things in one file<a class="here" href="#two-things-in-one-file" aria-label="Link to this part">#</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Has</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The plant model</td>
+<td>What things are and how they are connected</td>
+<td>Pump, tag, flow rate, pipe from A to B</td>
+</tr>
+<tr>
+<td>The diagram</td>
+<td>How it is drawn</td>
+<td>Symbol, place on the paper, lines, texts</td>
+</tr>
+</tbody></table></div>
+<p>The editor keeps the two together. That is why it cares whether a line only touches a pump, or is
+connected to it.</p>
+<h2 id="what-the-parts-are-called">What the parts are called<a class="here" href="#what-the-parts-are-called" aria-label="Link to this part">#</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Word</th>
+<th>Means</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Class</td>
+<td>A kind of object, such as <em>centrifugal pump</em> or <em>ball valve</em></td>
+</tr>
+<tr>
+<td>Property</td>
+<td>A value of an object, such as its tag or design pressure</td>
+</tr>
+<tr>
+<td>Nozzle</td>
+<td>The place on equipment where a pipe is connected</td>
+</tr>
+<tr>
+<td>Pipeline</td>
+<td>Everything with one line number. DEXPI calls it a <em>piping network system</em></td>
+</tr>
+<tr>
+<td>Segment</td>
+<td>A part of a pipeline with the same data. DEXPI calls it a <em>piping network segment</em></td>
+</tr>
+<tr>
+<td>Tee</td>
+<td>Where a branch leaves a pipe</td>
+</tr>
+<tr>
+<td>Off-page connector</td>
+<td>Where a line goes on to another sheet</td>
+</tr>
+<tr>
+<td>Process instrumentation function</td>
+<td>An instrument: what it measures or does, not the device itself</td>
+</tr>
+<tr>
+<td>Actuator</td>
+<td>What moves a valve</td>
+</tr>
+<tr>
+<td>Instrument loop</td>
+<td>Instruments that work together</td>
+</tr>
+<tr>
+<td>Measuring line</td>
+<td>The line from where something is measured to its instrument</td>
+</tr>
+<tr>
+<td>Id</td>
+<td>The name of an object inside one file</td>
+</tr>
+<tr>
+<td>Permanent id</td>
+<td>A name an object keeps for ever, in all files. It is never changed by moving, saving or editing</td>
+</tr>
+</tbody></table></div>
+<h2 id="profiles">Profiles<a class="here" href="#profiles" aria-label="Link to this part">#</a></h2>
+<p>DEXPI is made for everyone, so it leaves things open. A <strong>profile</strong> fills them in: which symbols, which
+extra classes and which values are required. <strong>DISC</strong> is such an agreement, made by
+Equinor, Aker BP, Aker Solutions and Aibel. Its profile and the example sheets in this app come from the
+<a href="https://github.com/ToniaPedersen/DISCDEXPI_2026Pack">DISC DEXPI 2026 Pack</a>.</p>
+<h2 id="versions">Versions<a class="here" href="#versions" aria-label="Link to this part">#</a></h2>
+<p>This app works with DEXPI 2.0.0 and 2.0.1. Each file says which one it uses. The version of a sheet is
+under Properties with nothing selected, and is only changed when you do it.</p>
+<p>DEXPI 1.x, also called Proteus, is another format, and cannot be opened.</p>
+<h2 id="read-more">Read more<a class="here" href="#read-more" aria-label="Link to this part">#</a></h2>
+<ul>
+<li><a href="https://dexpi.org">dexpi.org</a></li>
+<li><a href="https://github.com/vegarringdal/dexpi-viewer">DEXPI Viewer</a>, our sister project for looking at DEXPI files</li>
+</ul>
+
+<nav class="turn" aria-label="Pages before and after"><a class="before" href="symbols.html"><small>Before</small>Symbols of the DISC Profile</a><a class="after" href="trouble.html"><small>Next</small>When something is wrong</a></nav>
+</main>
+<aside class="contents"><h2>On this page</h2><ul><li><a href="#two-things-in-one-file">Two things in one file</a></li><li><a href="#what-the-parts-are-called">What the parts are called</a></li><li><a href="#profiles">Profiles</a></li><li><a href="#versions">Versions</a></li><li><a href="#read-more">Read more</a></li></ul></aside>
+</div>
+</body>
+</html>

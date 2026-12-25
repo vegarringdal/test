@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your first P&amp;ID - DEXPI Designer manual</title>
+<script>document.documentElement.dataset.theme = localStorage.getItem("dexpi-designer:theme") === "dark" ? "dark" : "light";</script>
+<link rel="stylesheet" href="manual.css">
+<script type="module" src="manual.js" data-theme-key="dexpi-designer:theme"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header>
+<button type="button" id="menu-button" aria-label="Pages" aria-expanded="false" aria-controls="menu">☰</button>
+<a class="name" href="index.html">DEXPI Designer <span>manual</span></a>
+<div class="search" role="search">
+<input type="search" id="search" placeholder="Search the manual" aria-label="Search the manual" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found">
+<kbd>/</kbd>
+<ol id="found" role="listbox" aria-label="Found" hidden></ol>
+</div>
+<button type="button" id="theme-button" aria-label="Switch between light and dark">◐</button>
+<a class="app" href="../index.html">Open the app</a>
+</header>
+<div class="page">
+<nav id="menu" aria-label="Pages of the manual"><h2>Start</h2><ul><li><a href="index.html">DEXPI Designer manual</a></li><li><a href="getting-started.html" aria-current="page">Your first P&amp;ID</a></li><li><a href="tasks.html">How do I …?</a></li><li><a href="screen.html">The screen</a></li></ul>
+<h2>Draw</h2><ul><li><a href="items.html">Items and symbols</a></li><li><a href="lines.html">Pipes</a></li><li><a href="instruments.html">Instruments and signals</a></li><li><a href="properties.html">Properties and tags</a></li><li><a href="annotate.html">Notes, shapes and clouds</a></li><li><a href="sheet-setup.html">Paper, frame and title block</a></li></ul>
+<h2>Projects</h2><ul><li><a href="files.html">Files and saving</a></li><li><a href="many-sheets.html">Many sheets</a></li><li><a href="lists.html">Lists, search and model</a></li><li><a href="export.html">Export and print</a></li></ul>
+<h2>Check</h2><ul><li><a href="checking.html">Check a drawing</a></li><li><a href="clean-up.html">Clean up</a></li><li><a href="review.html">Look closer and compare</a></li></ul>
+<h2>Profiles</h2><ul><li><a href="profiles.html">Design a profile</a></li><li><a href="control-diagrams.html">Control diagrams</a></li></ul>
+<h2>Reference</h2><ul><li><a href="shortcuts.html">Shortcuts</a></li><li><a href="checks.html">All checks</a></li><li><a href="symbols.html">Symbols of the DISC Profile</a></li><li><a href="dexpi.html">DEXPI in five minutes</a></li><li><a href="trouble.html">When something is wrong</a></li></ul></nav>
+<main id="main">
+<h1 id="your-first-pid">Your first P&amp;ID</h1>
+<p>You draw a small system: a pump that fills a vessel, and a valve that keeps the level. On the way you
+use nearly everything an ordinary sheet needs. Allow about fifteen minutes.</p>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:728px" data-w="728" data-h="312"><img src="images/first-tags.webp" alt="The sheet you are going to draw" width="728" height="312" loading="lazy"></button><figcaption>The sheet you are going to draw</figcaption></figure>
+<h2 id="1-start-a-project">1. Start a project<a class="here" href="#1-start-a-project" aria-label="Link to this part">#</a></h2>
+<ol class="steps">
+<li>Open the app and click <strong>New project</strong>.</li>
+<li>Give it a name. Set <strong>Size</strong> to <strong>A3</strong>, as the drawing is small.</li>
+<li>Leave <strong>Use profile DISC</strong> ticked. A profile brings the symbols.</li>
+<li>Click <strong>Create</strong>.</li>
+</ol>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:464px" data-w="464" data-h="392"><img src="images/new-project.webp" alt="The New project dialog" width="464" height="392" loading="lazy"></button><figcaption>The New project dialog</figcaption></figure>
+<p>You get an empty sheet with a frame and a title block. It is kept in the browser from now on, so
+nothing is lost if you close the window.</p>
+<h2 id="2-place-the-equipment">2. Place the equipment<a class="here" href="#2-place-the-equipment" aria-label="Link to this part">#</a></h2>
+<ol class="steps">
+<li>Open the <strong>Symbols</strong> panel on the left (<kbd>P</kbd> <span class="then">then</span> <kbd>Y</kbd>).</li>
+<li>Type <code>centrifugal pump</code>, click <strong>ND0136</strong>, and then click on the sheet. Dragging the symbol there does the same.</li>
+<li>Do the same with <code>pressure vessel</code> (<strong>ND0168</strong>), and place it to the right of the pump and a little higher.</li>
+<li>Search for <code>opc flow</code>. Place <strong>ND0008A</strong> (flow in) at the left and <strong>ND0009A</strong> (flow out) at the right. These are off-page connectors: here the pipe comes from another sheet, or goes on to one.</li>
+<li>Press <kbd>Esc</kbd> when you are done placing.</li>
+</ol>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:728px" data-w="728" data-h="312"><img src="images/first-equipment.webp" alt="The equipment, with nothing connected yet" width="728" height="312" loading="lazy"><span class="mark" style="left:1.374%;top:69.231%;width:12.775%;height:8.013%"><span class="sign tl">1</span></span><span class="mark" style="left:22.802%;top:65.385%;width:6.593%;height:15.385%"><span class="sign tl">2</span></span><span class="mark" style="left:49.588%;top:5.449%;width:10.165%;height:62.821%"><span class="sign tl">3</span></span><span class="mark" style="left:85.302%;top:87.500%;width:12.775%;height:8.013%"><span class="sign tl">4</span></span></button><figcaption>The equipment, with nothing connected yet</figcaption></figure>
+<ol class="legend">
+<li>The pipe comes in here</li>
+<li>The pump</li>
+<li>The vessel</li>
+<li>The pipe goes out here</li>
+</ol>
+<p>The <strong>red circles</strong> are connection points with nothing on them yet. They are only on your screen, and
+go away as you connect things.</p>
+<h2 id="3-draw-the-pipes">3. Draw the pipes<a class="here" href="#3-draw-the-pipes" aria-label="Link to this part">#</a></h2>
+<p>Draw in the direction of flow. Press <kbd>L</kbd> for the pipe tool.</p>
+<ol class="steps">
+<li>Click the incoming connector, and then the left side of the pump.</li>
+<li>Click the red circle on top of the pump, and then inside the vessel. The pipe finds the way, and the vessel gets a nozzle on the side that faces the pump.</li>
+<li>Click inside the vessel near the bottom, click below it for a corner, and then click the outgoing connector.</li>
+<li>Press <kbd>V</kbd> to go back to selecting.</li>
+</ol>
+<figure class="film"><video src="clips/draw-pipe.webm" poster="clips/draw-pipe.webp" muted loop playsinline controls preload="none" aria-label="Drawing the first two pipes"></video><figcaption>Drawing the first two pipes</figcaption></figure>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:728px" data-w="728" data-h="312"><img src="images/first-pipes.webp" alt="All three pipes" width="728" height="312" loading="lazy"><span class="mark" style="left:13.599%;top:69.872%;width:10.165%;height:6.731%"><span class="sign tl">1</span></span><span class="mark" style="left:24.588%;top:39.423%;width:25.824%;height:28.526%"><span class="sign tl">2</span></span><span class="mark" style="left:53.297%;top:67.308%;width:32.005%;height:27.564%"><span class="sign tl">3</span></span></button><figcaption>All three pipes</figcaption></figure>
+<ol class="legend">
+<li>From the connector to the pump</li>
+<li>From the top of the pump into the side of the vessel</li>
+<li>From the bottom of the vessel to the outgoing connector</li>
+</ol>
+<aside class="box tip"><strong class="box-title">Tip</strong><p>Something wrong? <kbd>Ctrl</kbd><span class="plus">+</span><kbd>Z</kbd> takes back one step, up to 500 of them.</p>
+</aside>
+<h2 id="4-put-valves-in-the-pipes">4. Put valves in the pipes<a class="here" href="#4-put-valves-in-the-pipes" aria-label="Link to this part">#</a></h2>
+<ol class="steps">
+<li>In the Symbols panel, search for <code>ball</code> and choose <strong>ND0193A</strong>, a manual valve. Click on the pipe before the pump. The pipe opens and the valve sits in it.</li>
+<li>Search for <code>globe</code> and place <strong>ND0183B</strong> on the pipe that leaves the vessel.</li>
+<li>Search for <code>diaphragm actuator</code>, choose <strong>ND0056</strong> and click on the globe valve. The valve now has an actuator.</li>
+</ol>
+<figure class="film"><video src="clips/insert-valve.webm" poster="clips/insert-valve.webp" muted loop playsinline controls preload="none" aria-label="Placing a valve in a pipe, and moving it along"></video><figcaption>Placing a valve in a pipe, and moving it along</figcaption></figure>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:728px" data-w="728" data-h="312"><img src="images/first-valves.webp" alt="The two valves" width="728" height="312" loading="lazy"><span class="mark" style="left:16.484%;top:67.949%;width:4.533%;height:10.577%"><span class="sign tl">1</span></span><span class="mark" style="left:70.742%;top:83.013%;width:4.533%;height:12.179%"><span class="sign tl">2</span></span></button><figcaption>The two valves</figcaption></figure>
+<ol class="legend">
+<li>The manual ball valve</li>
+<li>The control valve with its actuator</li>
+</ol>
+<h2 id="5-add-the-instruments">5. Add the instruments<a class="here" href="#5-add-the-instruments" aria-label="Link to this part">#</a></h2>
+<ol class="steps">
+<li>Search for <code>field instrument</code> and place <strong>ND0023</strong> so that it touches the pipe between the pump and the vessel. The pipe lights up: the instrument is attached to it, and needs no line.</li>
+<li>Place another <strong>ND0023</strong> to the right of the vessel, and a <strong>ND0269</strong> (<code>sas function</code>) further right.</li>
+<li>Press <kbd>I</kbd> for the signal tool. Click the right side of the vessel, and then the first instrument. This becomes a measuring line.</li>
+<li>Press <kbd>I</kbd> again if needed, and draw from the first instrument to the second, and from the second to the top of the actuator. These become signals.</li>
+</ol>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:728px" data-w="728" data-h="312"><img src="images/first-instruments.webp" alt="The instruments and signals" width="728" height="312" loading="lazy"><span class="mark" style="left:36.264%;top:32.692%;width:5.495%;height:12.821%"><span class="sign tl">1</span></span><span class="mark" style="left:58.379%;top:35.897%;width:9.478%;height:14.103%"><span class="sign tl">2</span></span><span class="mark" style="left:70.192%;top:36.218%;width:5.495%;height:12.821%"><span class="sign tl">3</span></span><span class="mark" style="left:71.429%;top:46.154%;width:2.885%;height:39.103%"><span class="sign tl">4</span></span></button><figcaption>The instruments and signals</figcaption></figure>
+<ol class="legend">
+<li>A gauge that sits on the pipe</li>
+<li>A measuring line from the vessel to the level transmitter</li>
+<li>The controller</li>
+<li>The signal to the control valve</li>
+</ol>
+<p>You do not say what kind of line it is. The app sees it from what you connect.</p>
+<h2 id="6-fill-in-the-tags">6. Fill in the tags<a class="here" href="#6-fill-in-the-tags" aria-label="Link to this part">#</a></h2>
+<p>Click an item, and fill in its tag under <strong>Properties</strong> on the right.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Property</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Pump</td>
+<td>Tag name, Object display name</td>
+<td><code>20PA001</code></td>
+</tr>
+<tr>
+<td>Vessel</td>
+<td>Tag name, Object display name</td>
+<td><code>20VA001</code></td>
+</tr>
+<tr>
+<td>Gauge</td>
+<td>Tag type, Process instrumentation function number</td>
+<td><code>PI</code>, <code>0001</code></td>
+</tr>
+<tr>
+<td>Transmitter</td>
+<td>Tag type, Process instrumentation function number</td>
+<td><code>LT</code>, <code>0002</code></td>
+</tr>
+<tr>
+<td>Controller</td>
+<td>Tag type, Process instrumentation function number</td>
+<td><code>LIC</code>, <code>0002</code></td>
+</tr>
+</tbody></table></div>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:372px" data-w="372" data-h="836"><img src="images/first-properties.webp" alt="Properties of the pump" width="372" height="836" loading="lazy"><span class="mark" style="left:40.860%;top:19.139%;width:47.581%;height:3.589%"><span class="sign tl">1</span></span><span class="mark" style="left:40.860%;top:22.967%;width:47.581%;height:3.589%"><span class="sign tl">2</span></span></button><figcaption>Properties of the pump</figcaption></figure>
+<ol class="legend">
+<li>The tag itself</li>
+<li>The text that the symbol shows</li>
+</ol>
+<p>The texts on the drawing change as soon as you leave the field. You never write a tag on the drawing by hand.</p>
+<h2 id="7-finish-the-sheet">7. Finish the sheet<a class="here" href="#7-finish-the-sheet" aria-label="Link to this part">#</a></h2>
+<ol class="steps">
+<li>Click on empty paper. Properties now shows the sheet. Fill in the drawing number, name and revision, and see them in the title block.</li>
+<li>Look at the <strong>Problems</strong> panel at the bottom. The two connectors do not lead anywhere yet, and that is right for now. The question mark beside each check says what it means.</li>
+<li>Press <kbd>Ctrl</kbd><span class="plus">+</span><kbd>S</kbd> to save the sheet as a DEXPI file.</li>
+<li>Press <kbd>Ctrl</kbd><span class="plus">+</span><kbd>E</kbd> and choose <strong>PDF</strong> for a drawing to send.</li>
+</ol>
+<h2 id="where-to-go-next">Where to go next<a class="here" href="#where-to-go-next" aria-label="Link to this part">#</a></h2>
+<ul>
+<li>Carry the outgoing pipe on to a second sheet: <a href="many-sheets.html#continue-a-line-on-another-sheet">Many sheets</a></li>
+<li>Learn to reshape pipes: <a href="lines.html">Pipes</a></li>
+<li>Look around in a complete project: click <strong>Open example</strong> on the start screen</li>
+</ul>
+
+<nav class="turn" aria-label="Pages before and after"><a class="before" href="index.html"><small>Before</small>DEXPI Designer manual</a><a class="after" href="tasks.html"><small>Next</small>How do I …?</a></nav>
+</main>
+<aside class="contents"><h2>On this page</h2><ul><li><a href="#1-start-a-project">1. Start a project</a></li><li><a href="#2-place-the-equipment">2. Place the equipment</a></li><li><a href="#3-draw-the-pipes">3. Draw the pipes</a></li><li><a href="#4-put-valves-in-the-pipes">4. Put valves in the pipes</a></li><li><a href="#5-add-the-instruments">5. Add the instruments</a></li><li><a href="#6-fill-in-the-tags">6. Fill in the tags</a></li><li><a href="#7-finish-the-sheet">7. Finish the sheet</a></li><li><a href="#where-to-go-next">Where to go next</a></li></ul></aside>
+</div>
+</body>
+</html>

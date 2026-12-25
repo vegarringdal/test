@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lists, search and model - DEXPI Designer manual</title>
+<script>document.documentElement.dataset.theme = localStorage.getItem("dexpi-designer:theme") === "dark" ? "dark" : "light";</script>
+<link rel="stylesheet" href="manual.css">
+<script type="module" src="manual.js" data-theme-key="dexpi-designer:theme"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header>
+<button type="button" id="menu-button" aria-label="Pages" aria-expanded="false" aria-controls="menu">☰</button>
+<a class="name" href="index.html">DEXPI Designer <span>manual</span></a>
+<div class="search" role="search">
+<input type="search" id="search" placeholder="Search the manual" aria-label="Search the manual" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found">
+<kbd>/</kbd>
+<ol id="found" role="listbox" aria-label="Found" hidden></ol>
+</div>
+<button type="button" id="theme-button" aria-label="Switch between light and dark">◐</button>
+<a class="app" href="../index.html">Open the app</a>
+</header>
+<div class="page">
+<nav id="menu" aria-label="Pages of the manual"><h2>Start</h2><ul><li><a href="index.html">DEXPI Designer manual</a></li><li><a href="getting-started.html">Your first P&amp;ID</a></li><li><a href="tasks.html">How do I …?</a></li><li><a href="screen.html">The screen</a></li></ul>
+<h2>Draw</h2><ul><li><a href="items.html">Items and symbols</a></li><li><a href="lines.html">Pipes</a></li><li><a href="instruments.html">Instruments and signals</a></li><li><a href="properties.html">Properties and tags</a></li><li><a href="annotate.html">Notes, shapes and clouds</a></li><li><a href="sheet-setup.html">Paper, frame and title block</a></li></ul>
+<h2>Projects</h2><ul><li><a href="files.html">Files and saving</a></li><li><a href="many-sheets.html">Many sheets</a></li><li><a href="lists.html" aria-current="page">Lists, search and model</a></li><li><a href="export.html">Export and print</a></li></ul>
+<h2>Check</h2><ul><li><a href="checking.html">Check a drawing</a></li><li><a href="clean-up.html">Clean up</a></li><li><a href="review.html">Look closer and compare</a></li></ul>
+<h2>Profiles</h2><ul><li><a href="profiles.html">Design a profile</a></li><li><a href="control-diagrams.html">Control diagrams</a></li></ul>
+<h2>Reference</h2><ul><li><a href="shortcuts.html">Shortcuts</a></li><li><a href="checks.html">All checks</a></li><li><a href="symbols.html">Symbols of the DISC Profile</a></li><li><a href="dexpi.html">DEXPI in five minutes</a></li><li><a href="trouble.html">When something is wrong</a></li></ul></nav>
+<main id="main">
+<h1 id="lists-search-and-model">Lists, search and model</h1>
+<p>These look at all sheets of the project together.</p>
+<h2 id="lists">Lists<a class="here" href="#lists" aria-label="Link to this part">#</a></h2>
+<p>The <strong>Lists</strong> panel (<kbd>P</kbd> <span class="then">then</span> <kbd>T</kbd>) shows equipment, lines, valves, instruments and more in a table.</p>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:1014px" data-w="1014" data-h="226"><img src="images/lists.webp" alt="The list of equipment" width="1014" height="226" loading="lazy"></button><figcaption>The list of equipment</figcaption></figure>
+<ul>
+<li>Choose <strong>what to list</strong> at the left, and search beside it.</li>
+<li>Change a value in the table, and it changes on the sheet.</li>
+<li>Click a column to sort.</li>
+<li><strong>Columns</strong> chooses which properties you see.</li>
+</ul>
+<h2 id="edit-in-a-spreadsheet">Edit in a spreadsheet<a class="here" href="#edit-in-a-spreadsheet" aria-label="Link to this part">#</a></h2>
+<ol class="steps">
+<li>Click <strong>CSV</strong> to save the list as you see it.</li>
+<li>Change the values in a spreadsheet, and save it as CSV again. Leave the last column alone, as it holds the id of each object.</li>
+<li>Click <strong>Import</strong>. The app shows every change before it makes them.</li>
+</ol>
+<aside class="box warning"><strong class="box-title">Watch out</strong><p>Spreadsheets change values by themselves, such as <code>007</code> into <code>7</code>. Look through the changes before you accept them.</p>
+</aside>
+<h2 id="find-and-replace">Find and replace<a class="here" href="#find-and-replace" aria-label="Link to this part">#</a></h2>
+<p>Press <kbd>Ctrl</kbd><span class="plus">+</span><kbd>F</kbd>. It looks in all values and texts of all sheets.</p>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:1014px" data-w="1014" data-h="226"><img src="images/find.webp" alt="Finding a piping class" width="1014" height="226" loading="lazy"></button><figcaption>Finding a piping class</figcaption></figure>
+<ul>
+<li><strong>Match case</strong> tells capital and small letters apart.</li>
+<li><strong>Whole value</strong> finds only values that are exactly this text.</li>
+</ul>
+<p>Click a result to go there. <strong>Replace all</strong> changes texts only, and leaves numbers and choices as they are.
+Replacing a drawing number also changes what refers to it. One undo takes it all back.</p>
+<h2 id="model-panel">Model panel<a class="here" href="#model-panel" aria-label="Link to this part">#</a></h2>
+<p>The <strong>Model</strong> panel (<kbd>P</kbd> <span class="then">then</span> <kbd>O</kbd>) shows what is in the files as a tree, by class.</p>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:304px" data-w="304" data-h="678"><img src="images/model.webp" alt="The model tree" width="304" height="678" loading="lazy"></button><figcaption>The model tree</figcaption></figure>
+<p>Here you find what is not on the drawing, such as instrument loops, plant areas and drivers. Click one to
+see its properties. Search with <strong>Search all sheets</strong>, by tag, class or id.</p>
+<p>To add something that is not drawn, see <a href="properties.html#parts-and-what-is-not-drawn">parts and what is not drawn</a>.</p>
+
+<nav class="turn" aria-label="Pages before and after"><a class="before" href="many-sheets.html"><small>Before</small>Many sheets</a><a class="after" href="export.html"><small>Next</small>Export and print</a></nav>
+</main>
+<aside class="contents"><h2>On this page</h2><ul><li><a href="#lists">Lists</a></li><li><a href="#edit-in-a-spreadsheet">Edit in a spreadsheet</a></li><li><a href="#find-and-replace">Find and replace</a></li><li><a href="#model-panel">Model panel</a></li></ul></aside>
+</div>
+</body>
+</html>

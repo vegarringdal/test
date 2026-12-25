@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Many sheets - DEXPI Designer manual</title>
+<script>document.documentElement.dataset.theme = localStorage.getItem("dexpi-designer:theme") === "dark" ? "dark" : "light";</script>
+<link rel="stylesheet" href="manual.css">
+<script type="module" src="manual.js" data-theme-key="dexpi-designer:theme"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header>
+<button type="button" id="menu-button" aria-label="Pages" aria-expanded="false" aria-controls="menu">☰</button>
+<a class="name" href="index.html">DEXPI Designer <span>manual</span></a>
+<div class="search" role="search">
+<input type="search" id="search" placeholder="Search the manual" aria-label="Search the manual" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found">
+<kbd>/</kbd>
+<ol id="found" role="listbox" aria-label="Found" hidden></ol>
+</div>
+<button type="button" id="theme-button" aria-label="Switch between light and dark">◐</button>
+<a class="app" href="../index.html">Open the app</a>
+</header>
+<div class="page">
+<nav id="menu" aria-label="Pages of the manual"><h2>Start</h2><ul><li><a href="index.html">DEXPI Designer manual</a></li><li><a href="getting-started.html">Your first P&amp;ID</a></li><li><a href="tasks.html">How do I …?</a></li><li><a href="screen.html">The screen</a></li></ul>
+<h2>Draw</h2><ul><li><a href="items.html">Items and symbols</a></li><li><a href="lines.html">Pipes</a></li><li><a href="instruments.html">Instruments and signals</a></li><li><a href="properties.html">Properties and tags</a></li><li><a href="annotate.html">Notes, shapes and clouds</a></li><li><a href="sheet-setup.html">Paper, frame and title block</a></li></ul>
+<h2>Projects</h2><ul><li><a href="files.html">Files and saving</a></li><li><a href="many-sheets.html" aria-current="page">Many sheets</a></li><li><a href="lists.html">Lists, search and model</a></li><li><a href="export.html">Export and print</a></li></ul>
+<h2>Check</h2><ul><li><a href="checking.html">Check a drawing</a></li><li><a href="clean-up.html">Clean up</a></li><li><a href="review.html">Look closer and compare</a></li></ul>
+<h2>Profiles</h2><ul><li><a href="profiles.html">Design a profile</a></li><li><a href="control-diagrams.html">Control diagrams</a></li></ul>
+<h2>Reference</h2><ul><li><a href="shortcuts.html">Shortcuts</a></li><li><a href="checks.html">All checks</a></li><li><a href="symbols.html">Symbols of the DISC Profile</a></li><li><a href="dexpi.html">DEXPI in five minutes</a></li><li><a href="trouble.html">When something is wrong</a></li></ul></nav>
+<main id="main">
+<h1 id="many-sheets">Many sheets</h1>
+<p>All sheets of a system are in one project. The app knows how they hang together.</p>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:304px" data-w="304" data-h="498"><img src="images/sheets.webp" alt="The Sheets panel" width="304" height="498" loading="lazy"><span class="mark" style="left:1.974%;top:5.823%;width:94.079%;height:6.024%"><span class="sign tl">1</span></span><span class="mark" style="left:16.776%;top:17.671%;width:80.921%;height:16.466%"><span class="sign tl">2</span></span><span class="mark" style="left:20.066%;top:42.169%;width:35.197%;height:8.434%"><span class="sign tl">3</span></span><span class="mark" style="left:7.895%;top:51.406%;width:87.171%;height:6.024%"><span class="sign tl">4</span></span></button><figcaption>The Sheets panel</figcaption></figure>
+<ol class="legend">
+<li>Add a sheet, import files or compare</li>
+<li>The sheets. Click one to open it</li>
+<li>The profiles the sheets use</li>
+<li>Add a profile, or make one</li>
+</ol>
+<h2 id="add-a-sheet">Add a sheet<a class="here" href="#add-a-sheet" aria-label="Link to this part">#</a></h2>
+<p>Press <kbd>Alt</kbd><span class="plus">+</span><kbd>N</kbd> or click <strong>New sheet</strong>. It gets the next drawing number, and the frame and title
+block of the open sheet. Right-click a sheet for the rest:</p>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:307px" data-w="307" data-h="292"><img src="images/sheet-menu.webp" alt="The menu of a sheet" width="307" height="292" loading="lazy"></button><figcaption>The menu of a sheet</figcaption></figure>
+<p><strong>Duplicate</strong> makes a copy with new ids and the next free number. <strong>Move up</strong> and <strong>Move down</strong> change the order.</p>
+<p>To give a sheet another number, change its drawing number under Properties with nothing selected.</p>
+<h2 id="remove-a-sheet">Remove a sheet<a class="here" href="#remove-a-sheet" aria-label="Link to this part">#</a></h2>
+<p>Right-click it and choose <strong>Remove from project</strong>. Its file is not deleted, but changes you have not saved
+are lost. This cannot be undone, and what you did before it cannot be undone any more either.</p>
+<h2 id="continue-a-line-on-another-sheet">Continue a line on another sheet<a class="here" href="#continue-a-line-on-another-sheet" aria-label="Link to this part">#</a></h2>
+<p>A pipe that leaves the sheet ends in an <strong>off-page connector</strong>. Its other end is a connector on the next sheet.</p>
+<ol class="steps">
+<li>Draw the pipe to an outgoing connector.</li>
+<li>Right-click the connector and choose <strong>Continue on new sheet</strong>. For a sheet that exists, choose it under <strong>Continue on…</strong> in Properties.</li>
+<li>The app makes the other end, with the same number and the same line data. Draw on from there.</li>
+</ol>
+<figure class="film"><video src="clips/continue-line.webm" poster="clips/continue-line.webp" muted loop playsinline controls preload="none" aria-label="Continuing a pipe on a new sheet"></video><figcaption>Continuing a pipe on a new sheet</figcaption></figure>
+<p><strong>Double-click</strong> a connector to jump to its other end.</p>
+<p>To connect two connectors that are there already, select one and choose the other under <strong>Leads to</strong>:</p>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:372px" data-w="372" data-h="330"><img src="images/other-end.webp" alt="The other end of a connector" width="372" height="330" loading="lazy"></button><figcaption>The other end of a connector</figcaption></figure>
+<p>Change the number of a connector or a sheet, and the other side changes along. When the line data is not
+the same on both sheets, Properties shows the difference and can copy it across.</p>
+<p><strong>Disconnect</strong> takes the two ends apart. Both connectors stay on their sheets.</p>
+<p>A signal belongs to an instrument on each sheet. So draw its other end from the instrument there, and then
+choose it under <strong>Leads to</strong>.</p>
+<h2 id="move-a-part-to-another-sheet">Move a part to another sheet<a class="here" href="#move-a-part-to-another-sheet" aria-label="Link to this part">#</a></h2>
+<ol class="steps">
+<li>Select what should move.</li>
+<li>Press <kbd>S</kbd> <span class="then">then</span> <kbd>H</kbd>, or right-click and choose <strong>Move to other sheet…</strong>.</li>
+<li>Choose the sheet. The dialog says which lines will be cut, and what goes along.</li>
+</ol>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:444px" data-w="444" data-h="240"><img src="images/move-to-sheet.webp" alt="Moving a pump to a new sheet" width="444" height="240" loading="lazy"></button><figcaption>Moving a pump to a new sheet</figcaption></figure>
+<p>Everything keeps its ids, data and place on the paper. A line that is cut goes on through a pair of
+connectors.</p>
+<h2 id="project-map">Project map<a class="here" href="#project-map" aria-label="Link to this part">#</a></h2>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:304px" data-w="304" data-h="432"><img src="images/project-map.webp" alt="The project map" width="304" height="432" loading="lazy"></button><figcaption>The project map</figcaption></figure>
+<p>The map (<kbd>P</kbd> <span class="then">then</span> <kbd>M</kbd>) shows all sheets and the lines between them.</p>
+<ul>
+<li>Click a sheet to open it, and drag it to move it.</li>
+<li>Click a line to go to its other end.</li>
+<li>A short red line is a connector that leads nowhere.</li>
+<li>The buttons at the bottom arrange the sheets in the direction of flow, and show them all.</li>
+</ul>
+<h2 id="lines-over-several-sheets">Lines over several sheets<a class="here" href="#lines-over-several-sheets" aria-label="Link to this part">#</a></h2>
+<p>The <strong>Lines</strong> panel (<kbd>P</kbd> <span class="then">then</span> <kbd>L</kbd>) lists every pipeline once, with its size, piping class and how many sheets it is on.</p>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:1014px" data-w="1014" data-h="226"><img src="images/lines.webp" alt="The Lines panel" width="1014" height="226" loading="lazy"></button><figcaption>The Lines panel</figcaption></figure>
+<p>Open a line to see each part, from where to where. Click a part to go there.</p>
+<h2 id="the-same-object-on-several-sheets">The same object on several sheets<a class="here" href="#the-same-object-on-several-sheets" aria-label="Link to this part">#</a></h2>
+<p>A tank or an instrument can be drawn on more than one sheet. Properties then has <strong>Also on</strong>, with links to the
+others. The app finds them by permanent id, and then by tag.</p>
+
+<nav class="turn" aria-label="Pages before and after"><a class="before" href="files.html"><small>Before</small>Files and saving</a><a class="after" href="lists.html"><small>Next</small>Lists, search and model</a></nav>
+</main>
+<aside class="contents"><h2>On this page</h2><ul><li><a href="#add-a-sheet">Add a sheet</a></li><li><a href="#remove-a-sheet">Remove a sheet</a></li><li><a href="#continue-a-line-on-another-sheet">Continue a line on another sheet</a></li><li><a href="#move-a-part-to-another-sheet">Move a part to another sheet</a></li><li><a href="#project-map">Project map</a></li><li><a href="#lines-over-several-sheets">Lines over several sheets</a></li><li><a href="#the-same-object-on-several-sheets">The same object on several sheets</a></li></ul></aside>
+</div>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When something is wrong - DEXPI Designer manual</title>
+<script>document.documentElement.dataset.theme = localStorage.getItem("dexpi-designer:theme") === "dark" ? "dark" : "light";</script>
+<link rel="stylesheet" href="manual.css">
+<script type="module" src="manual.js" data-theme-key="dexpi-designer:theme"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header>
+<button type="button" id="menu-button" aria-label="Pages" aria-expanded="false" aria-controls="menu">☰</button>
+<a class="name" href="index.html">DEXPI Designer <span>manual</span></a>
+<div class="search" role="search">
+<input type="search" id="search" placeholder="Search the manual" aria-label="Search the manual" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found">
+<kbd>/</kbd>
+<ol id="found" role="listbox" aria-label="Found" hidden></ol>
+</div>
+<button type="button" id="theme-button" aria-label="Switch between light and dark">◐</button>
+<a class="app" href="../index.html">Open the app</a>
+</header>
+<div class="page">
+<nav id="menu" aria-label="Pages of the manual"><h2>Start</h2><ul><li><a href="index.html">DEXPI Designer manual</a></li><li><a href="getting-started.html">Your first P&amp;ID</a></li><li><a href="tasks.html">How do I …?</a></li><li><a href="screen.html">The screen</a></li></ul>
+<h2>Draw</h2><ul><li><a href="items.html">Items and symbols</a></li><li><a href="lines.html">Pipes</a></li><li><a href="instruments.html">Instruments and signals</a></li><li><a href="properties.html">Properties and tags</a></li><li><a href="annotate.html">Notes, shapes and clouds</a></li><li><a href="sheet-setup.html">Paper, frame and title block</a></li></ul>
+<h2>Projects</h2><ul><li><a href="files.html">Files and saving</a></li><li><a href="many-sheets.html">Many sheets</a></li><li><a href="lists.html">Lists, search and model</a></li><li><a href="export.html">Export and print</a></li></ul>
+<h2>Check</h2><ul><li><a href="checking.html">Check a drawing</a></li><li><a href="clean-up.html">Clean up</a></li><li><a href="review.html">Look closer and compare</a></li></ul>
+<h2>Profiles</h2><ul><li><a href="profiles.html">Design a profile</a></li><li><a href="control-diagrams.html">Control diagrams</a></li></ul>
+<h2>Reference</h2><ul><li><a href="shortcuts.html">Shortcuts</a></li><li><a href="checks.html">All checks</a></li><li><a href="symbols.html">Symbols of the DISC Profile</a></li><li><a href="dexpi.html">DEXPI in five minutes</a></li><li><a href="trouble.html" aria-current="page">When something is wrong</a></li></ul></nav>
+<main id="main">
+<h1 id="when-something-is-wrong">When something is wrong</h1>
+<h2 id="drawing">Drawing<a class="here" href="#drawing" aria-label="Link to this part">#</a></h2>
+<p><strong>I cannot place a symbol by dragging inside the sheet.</strong> Click the symbol in the Symbols panel, then click
+on the sheet. Or drag it from the panel.</p>
+<p><strong>Red circles on everything.</strong> They mark what is not connected yet. Hide them with <kbd>Z</kbd> <span class="then">then</span> <kbd>E</kbd>.</p>
+<p><strong>My pipe looks connected, but has a red circle.</strong> It only touches. Drag its end onto the connection point,
+or right-click an amber circle if there is one.</p>
+<p><strong>A pipe will not go to an instrument.</strong> Pipes and instruments are connected with a signal or measuring line. Press <kbd>I</kbd>.</p>
+<p><strong>I cannot put things exactly where I want.</strong> Hold <kbd>Alt</kbd> while you drag, or make <strong>Snap</strong> smaller in the ribbon.</p>
+<p><strong>Nothing on the sheet can be changed.</strong> Look for <strong>Locked</strong> under the drawing, and click it to <a href="files.html#lock-a-sheet">unlock the sheet</a>.</p>
+<p><strong>A shortcut does nothing.</strong> Click on the drawing first. Keys do nothing while you type in a field or a
+dialog is open. Look in Settings, Shortcuts whether the key was changed.</p>
+<p><strong>A panel is gone.</strong> Press <kbd>P</kbd> <span class="then">then</span> <kbd>R</kbd>.</p>
+<h2 id="files">Files<a class="here" href="#files" aria-label="Link to this part">#</a></h2>
+<p><strong>My file did not change.</strong> It changes only when you save, with <kbd>Ctrl</kbd><span class="plus">+</span><kbd>S</kbd>. In Firefox and Safari you get a new file under Downloads.</p>
+<p><strong>A file will not open.</strong> It has to be DEXPI 2.0 in XML. DEXPI 1.x (Proteus), PDF and DWG are not possible.</p>
+<p><strong>The project &quot;is open in another tab&quot;.</strong> Close the other tab. One project can be open in one tab at a time.</p>
+<p><strong>My project is gone.</strong> Projects are kept in one browser on one computer. Look whether you used another browser, or a private window,
+or cleared the browser&#39;s data. Then open the files you saved.</p>
+<p><strong>The symbols are missing.</strong> The sheet uses a profile that is not in the project. Add it with <strong>Import</strong> in the Sheets panel.</p>
+<h2 id="properties">Properties<a class="here" href="#properties" aria-label="Link to this part">#</a></h2>
+<p><strong>I cannot fill in a property.</strong> The profile does not allow it for this class. The tooltip says so.</p>
+<p><strong>A tag does not show on the drawing.</strong> The symbol may show another property than the one you filled in. Press <kbd>Z</kbd> <span class="then">then</span> <kbd>Y</kbd> to see which.</p>
+<p><strong>The whole pipeline changed, and I wanted one pipe.</strong> Line data belongs to the pipeline. Break the pipe, or place a
+<a href="annotate.html#property-breaks">property break</a>.</p>
+<h2 id="what-the-app-cannot-do">What the app cannot do<a class="here" href="#what-the-app-cannot-do" aria-label="Link to this part">#</a></h2>
+<ul>
+<li>Open or make DWG, DXF, or DEXPI 1.x.</li>
+<li>Make DEXPI from a PDF or a picture. You can <a href="sheet-setup.html#reference-image">trace a picture</a>.</li>
+<li>Show pictures or logos on a sheet, as DEXPI has none.</li>
+<li>Keep a table of earlier revisions. DEXPI has only the current one.</li>
+<li>Know which parts a piping class allows.</li>
+<li>Let two people work on the same project at once. Work on different files, and share the folder.</li>
+</ul>
+<h2 id="report-a-fault">Report a fault<a class="here" href="#report-a-fault" aria-label="Link to this part">#</a></h2>
+<p>Tell us on <a href="https://github.com/vegarringdal/dexpi-designer/issues">GitHub</a>: what you did, what happened, and
+what you expected. The version is in Settings, About. A small file that shows the fault helps a lot.</p>
+
+<nav class="turn" aria-label="Pages before and after"><a class="before" href="dexpi.html"><small>Before</small>DEXPI in five minutes</a></nav>
+</main>
+<aside class="contents"><h2>On this page</h2><ul><li><a href="#drawing">Drawing</a></li><li><a href="#files">Files</a></li><li><a href="#properties">Properties</a></li><li><a href="#what-the-app-cannot-do">What the app cannot do</a></li><li><a href="#report-a-fault">Report a fault</a></li></ul></aside>
+</div>
+</body>
+</html>

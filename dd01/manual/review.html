@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Look closer and compare - DEXPI Designer manual</title>
+<script>document.documentElement.dataset.theme = localStorage.getItem("dexpi-designer:theme") === "dark" ? "dark" : "light";</script>
+<link rel="stylesheet" href="manual.css">
+<script type="module" src="manual.js" data-theme-key="dexpi-designer:theme"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header>
+<button type="button" id="menu-button" aria-label="Pages" aria-expanded="false" aria-controls="menu">☰</button>
+<a class="name" href="index.html">DEXPI Designer <span>manual</span></a>
+<div class="search" role="search">
+<input type="search" id="search" placeholder="Search the manual" aria-label="Search the manual" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found">
+<kbd>/</kbd>
+<ol id="found" role="listbox" aria-label="Found" hidden></ol>
+</div>
+<button type="button" id="theme-button" aria-label="Switch between light and dark">◐</button>
+<a class="app" href="../index.html">Open the app</a>
+</header>
+<div class="page">
+<nav id="menu" aria-label="Pages of the manual"><h2>Start</h2><ul><li><a href="index.html">DEXPI Designer manual</a></li><li><a href="getting-started.html">Your first P&amp;ID</a></li><li><a href="tasks.html">How do I …?</a></li><li><a href="screen.html">The screen</a></li></ul>
+<h2>Draw</h2><ul><li><a href="items.html">Items and symbols</a></li><li><a href="lines.html">Pipes</a></li><li><a href="instruments.html">Instruments and signals</a></li><li><a href="properties.html">Properties and tags</a></li><li><a href="annotate.html">Notes, shapes and clouds</a></li><li><a href="sheet-setup.html">Paper, frame and title block</a></li></ul>
+<h2>Projects</h2><ul><li><a href="files.html">Files and saving</a></li><li><a href="many-sheets.html">Many sheets</a></li><li><a href="lists.html">Lists, search and model</a></li><li><a href="export.html">Export and print</a></li></ul>
+<h2>Check</h2><ul><li><a href="checking.html">Check a drawing</a></li><li><a href="clean-up.html">Clean up</a></li><li><a href="review.html" aria-current="page">Look closer and compare</a></li></ul>
+<h2>Profiles</h2><ul><li><a href="profiles.html">Design a profile</a></li><li><a href="control-diagrams.html">Control diagrams</a></li></ul>
+<h2>Reference</h2><ul><li><a href="shortcuts.html">Shortcuts</a></li><li><a href="checks.html">All checks</a></li><li><a href="symbols.html">Symbols of the DISC Profile</a></li><li><a href="dexpi.html">DEXPI in five minutes</a></li><li><a href="trouble.html">When something is wrong</a></li></ul></nav>
+<main id="main">
+<h1 id="look-closer-and-compare">Look closer and compare</h1>
+<p>None of these change your drawing. The views are under <strong>Highlight</strong>, below the drawing.</p>
+<h2 id="follow-the-flow">Follow the flow<a class="here" href="#follow-the-flow" aria-label="Link to this part">#</a></h2>
+<p>Select a pipe or an item and press <kbd>Z</kbd> <span class="then">then</span> <kbd>T</kbd>.</p>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:1014px" data-w="1014" data-h="664"><img src="images/flow.webp" alt="The flow through a pump" width="1014" height="664" loading="lazy"></button><figcaption>The flow through a pump</figcaption></figure>
+<p>One colour shows where the flow comes from, and the other where it goes. It goes through equipment and on to
+other sheets.</p>
+<h2 id="let-the-flow-move">Let the flow move<a class="here" href="#let-the-flow-move" aria-label="Link to this part">#</a></h2>
+<p>Press <kbd>Z</kbd> <span class="then">then</span> <kbd>M</kbd>, or choose <strong>Moving arrows</strong> under <strong>Highlight</strong>. Arrows run along the lines: blue on
+pipes, green on signals.</p>
+<figure class="film"><video src="clips/moving-flow.webm" poster="clips/moving-flow.webp" muted loop playsinline controls preload="none" aria-label="Arrows that move with the flow"></video><figcaption>Arrows that move with the flow</figcaption></figure>
+<ul>
+<li>They go the way the data says, also where another program drew the line the other way round. So a pipe
+that is connected backwards is easy to spot. Select it and press <kbd>S</kbd> <span class="then">then</span> <kbd>F</kbd> to turn it.</li>
+<li>With the flow through an item shown, the arrows are only on that.</li>
+<li>They are never exported. If your computer is set to show less movement, they stand still.</li>
+</ul>
+<h2 id="colour-by-a-property">Colour by a property<a class="here" href="#colour-by-a-property" aria-label="Link to this part">#</a></h2>
+<p>Choose <strong>Highlight</strong>, and then a property such as piping class.</p>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:1014px" data-w="1014" data-h="664"><img src="images/colours.webp" alt="Pipes coloured by piping class" width="1014" height="664" loading="lazy"></button><figcaption>Pipes coloured by piping class</figcaption></figure>
+<ul>
+<li>Click a value in the list to see only that one. Click it again for all of them.</li>
+<li>The choices are the properties that differ between your pipelines.</li>
+<li>A value has the same colour on all sheets.</li>
+<li>The colours can go along in a <a href="export.html">PDF</a>. <strong>No colours</strong> turns them off.</li>
+</ul>
+<h2 id="connection-points">Connection points<a class="here" href="#connection-points" aria-label="Link to this part">#</a></h2>
+<p><kbd>Z</kbd> <span class="then">then</span> <kbd>P</kbd> shows every point where a line can be connected, and what is connected there.</p>
+<h2 id="look-at-a-symbol">Look at a symbol<a class="here" href="#look-at-a-symbol" aria-label="Link to this part">#</a></h2>
+<p>Select an item and press <kbd>Z</kbd> <span class="then">then</span> <kbd>Y</kbd>. In the Symbols panel, right-click the symbol.</p>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:924px" data-w="924" data-h="572"><img src="images/symbol.webp" alt="The symbol of a pump" width="924" height="572" loading="lazy"></button><figcaption>The symbol of a pump</figcaption></figure>
+<p>You see where lines connect and which way they leave, which properties it shows as text, its size, and its
+other variants. <strong>Change in profile</strong> opens it in the <a href="profiles.html">profile designer</a>.</p>
+<h2 id="compare-two-versions">Compare two versions<a class="here" href="#compare-two-versions" aria-label="Link to this part">#</a></h2>
+<ol class="steps">
+<li>Open the newer sheet.</li>
+<li>Click <strong>Compare</strong> in the Sheets panel (<kbd>Ctrl</kbd><span class="plus">+</span><kbd>Alt</kbd><span class="plus">+</span><kbd>D</kbd>).</li>
+<li>Choose the earlier version: another sheet of the project, the sheet as it was last saved, or a file.</li>
+</ol>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:784px" data-w="784" data-h="604"><img src="images/compare.webp" alt="What changed between two versions" width="784" height="604" loading="lazy"></button><figcaption>What changed between two versions</figcaption></figure>
+<p>The list has what was added, removed and changed, with old and new values. Click a row to see it on the
+sheet. <strong>Select on sheet</strong> selects all of it.</p>
+<h2 id="clouds-around-changes">Clouds around changes<a class="here" href="#clouds-around-changes" aria-label="Link to this part">#</a></h2>
+<p>In the same dialog, <strong>Draw clouds</strong> puts a revision cloud round everything that is new or changed, and
+where something was removed.</p>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:728px" data-w="728" data-h="312"><img src="images/change-clouds.webp" alt="A cloud round a new valve" width="728" height="312" loading="lazy"></button><figcaption>A cloud round a new valve</figcaption></figure>
+<p>What has a cloud already gets no second one. Set the revision number of the sheet first, as it is
+written in the triangle.</p>
+
+<nav class="turn" aria-label="Pages before and after"><a class="before" href="clean-up.html"><small>Before</small>Clean up</a><a class="after" href="profiles.html"><small>Next</small>Design a profile</a></nav>
+</main>
+<aside class="contents"><h2>On this page</h2><ul><li><a href="#follow-the-flow">Follow the flow</a></li><li><a href="#let-the-flow-move">Let the flow move</a></li><li><a href="#colour-by-a-property">Colour by a property</a></li><li><a href="#connection-points">Connection points</a></li><li><a href="#look-at-a-symbol">Look at a symbol</a></li><li><a href="#compare-two-versions">Compare two versions</a></li><li><a href="#clouds-around-changes">Clouds around changes</a></li></ul></aside>
+</div>
+</body>
+</html>

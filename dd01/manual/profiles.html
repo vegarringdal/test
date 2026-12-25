@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design a profile - DEXPI Designer manual</title>
+<script>document.documentElement.dataset.theme = localStorage.getItem("dexpi-designer:theme") === "dark" ? "dark" : "light";</script>
+<link rel="stylesheet" href="manual.css">
+<script type="module" src="manual.js" data-theme-key="dexpi-designer:theme"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header>
+<button type="button" id="menu-button" aria-label="Pages" aria-expanded="false" aria-controls="menu">☰</button>
+<a class="name" href="index.html">DEXPI Designer <span>manual</span></a>
+<div class="search" role="search">
+<input type="search" id="search" placeholder="Search the manual" aria-label="Search the manual" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found">
+<kbd>/</kbd>
+<ol id="found" role="listbox" aria-label="Found" hidden></ol>
+</div>
+<button type="button" id="theme-button" aria-label="Switch between light and dark">◐</button>
+<a class="app" href="../index.html">Open the app</a>
+</header>
+<div class="page">
+<nav id="menu" aria-label="Pages of the manual"><h2>Start</h2><ul><li><a href="index.html">DEXPI Designer manual</a></li><li><a href="getting-started.html">Your first P&amp;ID</a></li><li><a href="tasks.html">How do I …?</a></li><li><a href="screen.html">The screen</a></li></ul>
+<h2>Draw</h2><ul><li><a href="items.html">Items and symbols</a></li><li><a href="lines.html">Pipes</a></li><li><a href="instruments.html">Instruments and signals</a></li><li><a href="properties.html">Properties and tags</a></li><li><a href="annotate.html">Notes, shapes and clouds</a></li><li><a href="sheet-setup.html">Paper, frame and title block</a></li></ul>
+<h2>Projects</h2><ul><li><a href="files.html">Files and saving</a></li><li><a href="many-sheets.html">Many sheets</a></li><li><a href="lists.html">Lists, search and model</a></li><li><a href="export.html">Export and print</a></li></ul>
+<h2>Check</h2><ul><li><a href="checking.html">Check a drawing</a></li><li><a href="clean-up.html">Clean up</a></li><li><a href="review.html">Look closer and compare</a></li></ul>
+<h2>Profiles</h2><ul><li><a href="profiles.html" aria-current="page">Design a profile</a></li><li><a href="control-diagrams.html">Control diagrams</a></li></ul>
+<h2>Reference</h2><ul><li><a href="shortcuts.html">Shortcuts</a></li><li><a href="checks.html">All checks</a></li><li><a href="symbols.html">Symbols of the DISC Profile</a></li><li><a href="dexpi.html">DEXPI in five minutes</a></li><li><a href="trouble.html">When something is wrong</a></li></ul></nav>
+<main id="main">
+<h1 id="design-a-profile">Design a profile</h1>
+<p>A <strong>profile</strong> is a set of symbols, classes and rules on top of DEXPI. The DISC Profile is one. With the
+profile designer you look into a profile, change it, or make your own.</p>
+<aside class="box tip"><strong class="box-title">Tip</strong><p>To add a few symbols of your own, make a new profile next to the DISC Profile, and leave the DISC Profile as it is. A sheet can use both.</p>
+</aside>
+<h2 id="add-a-profile">Add a profile<a class="here" href="#add-a-profile" aria-label="Link to this part">#</a></h2>
+<p>In the Sheets panel:</p>
+<ul>
+<li><strong>Add bundled</strong> has the profiles that come with the app: the DISC Profile in several versions, a small set of basic symbols, and the SCD profile.</li>
+<li><strong>Import</strong> takes a profile from a file.</li>
+<li><strong>New profile</strong> makes an empty one.</li>
+</ul>
+<p>A project has one version of each profile. Adding another version replaces the old one, and the app asks first.</p>
+<p>A sheet starts to use a profile when you place one of its symbols or fill in one of its properties. You do
+not have to add it to the sheet.</p>
+<h2 id="find-your-way">Find your way<a class="here" href="#find-your-way" aria-label="Link to this part">#</a></h2>
+<p>Click a profile in the Sheets panel.</p>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:1700px" data-w="1700" data-h="950"><img src="images/profile-symbol.webp" alt="A symbol in the profile designer" width="1700" height="950" loading="lazy"><span class="mark" style="left:15.118%;top:0.211%;width:27.824%;height:10.947%"><span class="sign tl">1</span></span><span class="mark" style="left:18.588%;top:15.053%;width:14.059%;height:6.105%"><span class="sign tl">2</span></span><span class="mark" style="left:32.824%;top:17.263%;width:45.118%;height:62.211%"><span class="sign c">3</span></span><span class="mark" style="left:78.000%;top:11.684%;width:21.941%;height:88.211%"><span class="sign tr">4</span></span></button><figcaption>A symbol in the profile designer</figcaption></figure>
+<ol class="legend">
+<li>Tools for drawing a symbol</li>
+<li>What to show: symbols, classes, lists of values or rules. The plus adds something</li>
+<li>The symbol, drawn around its origin</li>
+<li>Its name, the class it stands for, and what may be done with it</li>
+</ol>
+<p>Sheets that use the profile are drawn again at once, so you see what a change does.</p>
+<h2 id="design-a-symbol">Design a symbol<a class="here" href="#design-a-symbol" aria-label="Link to this part">#</a></h2>
+<ol class="steps">
+<li>Choose <strong>Symbols</strong>, click the plus, and choose <strong>Symbol</strong>.</li>
+<li>Under Properties, give it a name and a description. Choose what it <strong>stands for</strong>. Placing the symbol makes an object of that class.</li>
+<li>Draw it with <strong>Line</strong>, <strong>Closed</strong>, <strong>Box</strong>, <strong>Ellipse</strong> and <strong>Arc</strong>.</li>
+<li>Add a <strong>Pipe point</strong> or <strong>Signal point</strong> for each place where a line connects. Set the direction the line leaves in.</li>
+<li>Add a <strong>Label</strong> for text that shows a property, such as <code>&lt;TagName&gt;</code>. Use <strong>Text</strong> for words that are always the same.</li>
+<li>Click <strong>Fit size</strong>, and <strong>Centre</strong> if the drawing is not around the origin.</li>
+<li>Open a sheet and place your symbol.</li>
+</ol>
+<p>Good to know:</p>
+<ul>
+<li>Put connection points on whole millimetres, or pipes will not line up.</li>
+<li>The <strong>origin</strong> is the point where the symbol is placed, and that it turns around.</li>
+<li><kbd>R</kbd>, <kbd>M</kbd>, <kbd>Ctrl</kbd><span class="plus">+</span><kbd>C</kbd> and <kbd>Ctrl</kbd><span class="plus">+</span><kbd>V</kbd> work here too, also from one symbol to another.</li>
+<li>Double-click a line to add a corner.</li>
+</ul>
+<h3 id="start-from-a-symbol-that-exists">Start from a symbol that exists<a class="here" href="#start-from-a-symbol-that-exists" aria-label="Link to this part">#</a></h3>
+<p>Right-click it in the list of the profile.</p>
+<ul>
+<li><strong>Copy to …</strong> puts a copy in another profile of the project. Change it there, and the first profile stays as it is.</li>
+<li><strong>Duplicate</strong> makes a copy in the same profile.</li>
+<li><strong>Rename</strong> changes the name on your sheets too.</li>
+<li><strong>Delete</strong> asks first when your sheets use it.</li>
+</ul>
+<p>This works for classes and lists of values too.</p>
+<h3 id="connection-points">Connection points<a class="here" href="#connection-points" aria-label="Link to this part">#</a></h3>
+<p>Click a point to set what connects to it, under Properties:</p>
+<ul>
+<li><strong>For</strong>: pipes, signals or neither. A <strong>help point</strong> connects nothing, and only helps with drawing.</li>
+<li><strong>Direction</strong>: the ways a line may leave. There can be several.</li>
+<li><strong>At least</strong> and <strong>At most</strong>: how many lines must and may be connected. This is for those who read the
+profile. The app does not check it.</li>
+</ul>
+<h3 id="what-may-be-done-with-it">What may be done with it<a class="here" href="#what-may-be-done-with-it" aria-label="Link to this part">#</a></h3>
+<p>Under <strong>Variant</strong>, choose whether the symbol may be turned, mirrored or made wider and higher on a sheet.
+A valve is mostly kept in its size, while a vessel may change.</p>
+<h2 id="variants">Variants<a class="here" href="#variants" aria-label="Link to this part">#</a></h2>
+<p>A symbol can look different depending on a property. A valve that is normally closed is drawn filled, for example.</p>
+<ol class="steps">
+<li>Click the copy button beside the variants above the drawing.</li>
+<li>Change the drawing.</li>
+<li>Set <strong>Drawn when</strong> to the property and its value.</li>
+</ol>
+<p>The first variant is used when no other fits.</p>
+<h2 id="classes-and-properties">Classes and properties<a class="here" href="#classes-and-properties" aria-label="Link to this part">#</a></h2>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:1014px" data-w="1014" data-h="664"><img src="images/profile-class.webp" alt="A class in the DISC Profile" width="1014" height="664" loading="lazy"></button><figcaption>A class in the DISC Profile</figcaption></figure>
+<ul>
+<li><strong>Classes</strong> are new kinds of objects. Each is <strong>based on</strong> a class that exists, and gets all its properties.</li>
+<li><strong>Added properties</strong> give more properties to a class that DEXPI has already.</li>
+<li><strong>Lists of values</strong> are the choices for a property.</li>
+<li><strong>Published objects</strong> are things every sheet can refer to, such as type codes.</li>
+</ul>
+<p>Change a name, and it changes in all sheets of the project too.</p>
+<h2 id="rules">Rules<a class="here" href="#rules" aria-label="Link to this part">#</a></h2>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:1014px" data-w="1014" data-h="664"><img src="images/profile-rules.webp" alt="What the DISC Profile allows" width="1014" height="664" loading="lazy"></button><figcaption>What the DISC Profile allows</figcaption></figure>
+<ul>
+<li><strong>Allowed classes and properties</strong>: what may be used on a sheet. The rest is under &quot;not allowed&quot; in Properties, and is reported.</li>
+<li><strong>Limit on a property</strong>: for example, that every pump must have a tag.</li>
+</ul>
+<p>A profile can also have rules written as expressions. Those are shown and kept, but the app does not run them.</p>
+<h2 id="check-it">Check it<a class="here" href="#check-it" aria-label="Link to this part">#</a></h2>
+<p>Faults in the profile are listed under <a href="checks.html#the-profile-itself">Problems</a>, such as a connection
+point off the grid or a variant that is never used.</p>
+<h2 id="compare-two-versions">Compare two versions<a class="here" href="#compare-two-versions" aria-label="Link to this part">#</a></h2>
+<p>Open the profile and click <strong>Compare</strong>. You see every symbol, class and rule that differs, and which of
+your sheets a change touches.</p>
+<h2 id="give-it-to-others">Give it to others<a class="here" href="#give-it-to-others" aria-label="Link to this part">#</a></h2>
+<ol class="steps">
+<li>Click the profile in the Sheets panel and change its <strong>Version</strong>. Sheets in the project follow.</li>
+<li>Save it, and send the <code>.xml</code> file.</li>
+</ol>
+
+<nav class="turn" aria-label="Pages before and after"><a class="before" href="review.html"><small>Before</small>Look closer and compare</a><a class="after" href="control-diagrams.html"><small>Next</small>Control diagrams</a></nav>
+</main>
+<aside class="contents"><h2>On this page</h2><ul><li><a href="#add-a-profile">Add a profile</a></li><li><a href="#find-your-way">Find your way</a></li><li><a href="#design-a-symbol">Design a symbol</a></li><li><a href="#variants">Variants</a></li><li><a href="#classes-and-properties">Classes and properties</a></li><li><a href="#rules">Rules</a></li><li><a href="#check-it">Check it</a></li><li><a href="#compare-two-versions">Compare two versions</a></li><li><a href="#give-it-to-others">Give it to others</a></li></ul></aside>
+</div>
+</body>
+</html>

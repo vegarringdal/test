@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DEXPI Designer manual</title>
+<script>document.documentElement.dataset.theme = localStorage.getItem("dexpi-designer:theme") === "dark" ? "dark" : "light";</script>
+<link rel="stylesheet" href="manual.css">
+<script type="module" src="manual.js" data-theme-key="dexpi-designer:theme"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header>
+<button type="button" id="menu-button" aria-label="Pages" aria-expanded="false" aria-controls="menu">☰</button>
+<a class="name" href="index.html">DEXPI Designer <span>manual</span></a>
+<div class="search" role="search">
+<input type="search" id="search" placeholder="Search the manual" aria-label="Search the manual" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found">
+<kbd>/</kbd>
+<ol id="found" role="listbox" aria-label="Found" hidden></ol>
+</div>
+<button type="button" id="theme-button" aria-label="Switch between light and dark">◐</button>
+<a class="app" href="../index.html">Open the app</a>
+</header>
+<div class="page">
+<nav id="menu" aria-label="Pages of the manual"><h2>Start</h2><ul><li><a href="index.html" aria-current="page">DEXPI Designer manual</a></li><li><a href="getting-started.html">Your first P&amp;ID</a></li><li><a href="tasks.html">How do I …?</a></li><li><a href="screen.html">The screen</a></li></ul>
+<h2>Draw</h2><ul><li><a href="items.html">Items and symbols</a></li><li><a href="lines.html">Pipes</a></li><li><a href="instruments.html">Instruments and signals</a></li><li><a href="properties.html">Properties and tags</a></li><li><a href="annotate.html">Notes, shapes and clouds</a></li><li><a href="sheet-setup.html">Paper, frame and title block</a></li></ul>
+<h2>Projects</h2><ul><li><a href="files.html">Files and saving</a></li><li><a href="many-sheets.html">Many sheets</a></li><li><a href="lists.html">Lists, search and model</a></li><li><a href="export.html">Export and print</a></li></ul>
+<h2>Check</h2><ul><li><a href="checking.html">Check a drawing</a></li><li><a href="clean-up.html">Clean up</a></li><li><a href="review.html">Look closer and compare</a></li></ul>
+<h2>Profiles</h2><ul><li><a href="profiles.html">Design a profile</a></li><li><a href="control-diagrams.html">Control diagrams</a></li></ul>
+<h2>Reference</h2><ul><li><a href="shortcuts.html">Shortcuts</a></li><li><a href="checks.html">All checks</a></li><li><a href="symbols.html">Symbols of the DISC Profile</a></li><li><a href="dexpi.html">DEXPI in five minutes</a></li><li><a href="trouble.html">When something is wrong</a></li></ul></nav>
+<main id="main">
+<h1 id="dexpi-designer-manual">DEXPI Designer manual</h1>
+<p>DEXPI Designer draws piping and instrumentation diagrams (P&amp;IDs) in your browser. Each sheet is a
+DEXPI 2.0 file, so what you draw is also data: a pump knows its tag, and a pipe knows what it
+connects. Your files never leave your computer.</p>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:1700px" data-w="1700" data-h="950"><img src="images/app.webp" alt="The app with the DISC example open" width="1700" height="950" loading="lazy"></button><figcaption>The app with the DISC example open</figcaption></figure>
+<h2 id="where-to-start">Where to start<a class="here" href="#where-to-start" aria-label="Link to this part">#</a></h2>
+<ul>
+<li><strong>New here?</strong> <a href="getting-started.html">Draw your first P&amp;ID</a>. It takes about fifteen minutes and shows most of what you need.</li>
+<li><strong>You know what you want to do.</strong> Look it up in <a href="tasks.html">How do I …?</a></li>
+<li><strong>You have a drawing from another program.</strong> Read <a href="files.html">Files and saving</a>, then <a href="clean-up.html">Clean up</a>.</li>
+<li><strong>You look after symbols and rules.</strong> Go to <a href="profiles.html">Design a profile</a>.</li>
+<li><strong>DEXPI is new to you.</strong> Read <a href="dexpi.html">DEXPI in five minutes</a>.</li>
+</ul>
+<h2 id="find-something">Find something<a class="here" href="#find-something" aria-label="Link to this part">#</a></h2>
+<ul>
+<li>Type in the search field at the top. <kbd>/</kbd> puts the cursor there.</li>
+<li>Press <kbd>F1</kbd> in the app. The manual opens at what the pointer is over, or at the tool or dialog you are using.</li>
+<li>In the <a href="checking.html">Problems</a> panel, the question mark beside a check opens its explanation.</li>
+<li>Rest the pointer on any button to read what it does, and which key does the same.</li>
+</ul>
+<p>Click a picture to see it larger. Films play by themselves while they are in view, and a click stops them.</p>
+
+<nav class="turn" aria-label="Pages before and after"><a class="after" href="getting-started.html"><small>Next</small>Your first P&amp;ID</a></nav>
+</main>
+<aside class="contents"><h2>On this page</h2><ul><li><a href="#where-to-start">Where to start</a></li><li><a href="#find-something">Find something</a></li></ul></aside>
+</div>
+</body>
+</html>

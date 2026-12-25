@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper, frame and title block - DEXPI Designer manual</title>
+<script>document.documentElement.dataset.theme = localStorage.getItem("dexpi-designer:theme") === "dark" ? "dark" : "light";</script>
+<link rel="stylesheet" href="manual.css">
+<script type="module" src="manual.js" data-theme-key="dexpi-designer:theme"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header>
+<button type="button" id="menu-button" aria-label="Pages" aria-expanded="false" aria-controls="menu">☰</button>
+<a class="name" href="index.html">DEXPI Designer <span>manual</span></a>
+<div class="search" role="search">
+<input type="search" id="search" placeholder="Search the manual" aria-label="Search the manual" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found">
+<kbd>/</kbd>
+<ol id="found" role="listbox" aria-label="Found" hidden></ol>
+</div>
+<button type="button" id="theme-button" aria-label="Switch between light and dark">◐</button>
+<a class="app" href="../index.html">Open the app</a>
+</header>
+<div class="page">
+<nav id="menu" aria-label="Pages of the manual"><h2>Start</h2><ul><li><a href="index.html">DEXPI Designer manual</a></li><li><a href="getting-started.html">Your first P&amp;ID</a></li><li><a href="tasks.html">How do I …?</a></li><li><a href="screen.html">The screen</a></li></ul>
+<h2>Draw</h2><ul><li><a href="items.html">Items and symbols</a></li><li><a href="lines.html">Pipes</a></li><li><a href="instruments.html">Instruments and signals</a></li><li><a href="properties.html">Properties and tags</a></li><li><a href="annotate.html">Notes, shapes and clouds</a></li><li><a href="sheet-setup.html" aria-current="page">Paper, frame and title block</a></li></ul>
+<h2>Projects</h2><ul><li><a href="files.html">Files and saving</a></li><li><a href="many-sheets.html">Many sheets</a></li><li><a href="lists.html">Lists, search and model</a></li><li><a href="export.html">Export and print</a></li></ul>
+<h2>Check</h2><ul><li><a href="checking.html">Check a drawing</a></li><li><a href="clean-up.html">Clean up</a></li><li><a href="review.html">Look closer and compare</a></li></ul>
+<h2>Profiles</h2><ul><li><a href="profiles.html">Design a profile</a></li><li><a href="control-diagrams.html">Control diagrams</a></li></ul>
+<h2>Reference</h2><ul><li><a href="shortcuts.html">Shortcuts</a></li><li><a href="checks.html">All checks</a></li><li><a href="symbols.html">Symbols of the DISC Profile</a></li><li><a href="dexpi.html">DEXPI in five minutes</a></li><li><a href="trouble.html">When something is wrong</a></li></ul></nav>
+<main id="main">
+<h1 id="paper-frame-and-title-block">Paper, frame and title block</h1>
+<p>These are under a right-click on the sheet in the <strong>Sheets</strong> panel.</p>
+<h2 id="paper-size">Paper size<a class="here" href="#paper-size" aria-label="Link to this part">#</a></h2>
+<p>Choose <strong>Paper size…</strong>. The drawing keeps its place from the upper left corner, and the frame and
+title block follow the new edges.</p>
+<h2 id="title-block">Title block<a class="here" href="#title-block" aria-label="Link to this part">#</a></h2>
+<p>Double-click the title block, or press <kbd>S</kbd> <span class="then">then</span> <kbd>B</kbd>.</p>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:744px" data-w="744" data-h="582"><img src="images/title-block.webp" alt="Designing the title block" width="744" height="582" loading="lazy"></button><figcaption>Designing the title block</figcaption></figure>
+<ol class="steps">
+<li>Click a cell.</li>
+<li>Divide it with <strong>Split side by side</strong> or <strong>Split up and down</strong>, or take it out with <strong>Remove cell</strong>.</li>
+<li>Choose what it <strong>shows</strong>: a property of the sheet, or a fixed text such as your company name.</li>
+<li>Set the sizes, and whether to use it on <strong>all sheets of this project</strong> and in new projects.</li>
+<li>Click <strong>Use</strong>.</li>
+</ol>
+<p>What is written in the cells, you fill in under Properties with nothing selected.</p>
+<p>A logo is not possible, as DEXPI has no pictures.</p>
+<h2 id="frame">Frame<a class="here" href="#frame" aria-label="Link to this part">#</a></h2>
+<p>Press <kbd>S</kbd> <span class="then">then</span> <kbd>E</kbd>, or choose <strong>Frame…</strong>.</p>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:584px" data-w="584" data-h="670"><img src="images/frame.webp" alt="The frame dialog" width="584" height="670" loading="lazy"></button><figcaption>The frame dialog</figcaption></figure>
+<p>Set the margins, and the zones with numbers and letters. Zones let you say where something is, such as
+&quot;look at C4&quot;.</p>
+<h3 id="a-frame-from-another-program">A frame from another program<a class="here" href="#a-frame-from-another-program" aria-label="Link to this part">#</a></h3>
+<p>The app leaves it alone until you replace it. The dialog starts with the sizes of the old frame. Replacing
+it takes away everything that was written in the old one, so copy what you need first.</p>
+<h2 id="reference-image">Reference image<a class="here" href="#reference-image" aria-label="Link to this part">#</a></h2>
+<p>Put a picture under the sheet to draw over, such as a scan of an old drawing.</p>
+<ol class="steps">
+<li>Click on empty paper, and open <strong>Reference image</strong> under Properties.</li>
+<li>Choose a picture. A PDF has to be saved as a picture first.</li>
+<li>Set its width and place until it fits the grid.</li>
+<li>Turn down <strong>Strength</strong> so that you see your own lines.</li>
+</ol>
+<p>The picture is a help for you. It is saved with the project, and never exported.</p>
+
+<nav class="turn" aria-label="Pages before and after"><a class="before" href="annotate.html"><small>Before</small>Notes, shapes and clouds</a><a class="after" href="files.html"><small>Next</small>Files and saving</a></nav>
+</main>
+<aside class="contents"><h2>On this page</h2><ul><li><a href="#paper-size">Paper size</a></li><li><a href="#title-block">Title block</a></li><li><a href="#frame">Frame</a></li><li><a href="#reference-image">Reference image</a></li></ul></aside>
+</div>
+</body>
+</html>

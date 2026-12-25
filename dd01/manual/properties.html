@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Properties and tags - DEXPI Designer manual</title>
+<script>document.documentElement.dataset.theme = localStorage.getItem("dexpi-designer:theme") === "dark" ? "dark" : "light";</script>
+<link rel="stylesheet" href="manual.css">
+<script type="module" src="manual.js" data-theme-key="dexpi-designer:theme"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header>
+<button type="button" id="menu-button" aria-label="Pages" aria-expanded="false" aria-controls="menu">☰</button>
+<a class="name" href="index.html">DEXPI Designer <span>manual</span></a>
+<div class="search" role="search">
+<input type="search" id="search" placeholder="Search the manual" aria-label="Search the manual" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found">
+<kbd>/</kbd>
+<ol id="found" role="listbox" aria-label="Found" hidden></ol>
+</div>
+<button type="button" id="theme-button" aria-label="Switch between light and dark">◐</button>
+<a class="app" href="../index.html">Open the app</a>
+</header>
+<div class="page">
+<nav id="menu" aria-label="Pages of the manual"><h2>Start</h2><ul><li><a href="index.html">DEXPI Designer manual</a></li><li><a href="getting-started.html">Your first P&amp;ID</a></li><li><a href="tasks.html">How do I …?</a></li><li><a href="screen.html">The screen</a></li></ul>
+<h2>Draw</h2><ul><li><a href="items.html">Items and symbols</a></li><li><a href="lines.html">Pipes</a></li><li><a href="instruments.html">Instruments and signals</a></li><li><a href="properties.html" aria-current="page">Properties and tags</a></li><li><a href="annotate.html">Notes, shapes and clouds</a></li><li><a href="sheet-setup.html">Paper, frame and title block</a></li></ul>
+<h2>Projects</h2><ul><li><a href="files.html">Files and saving</a></li><li><a href="many-sheets.html">Many sheets</a></li><li><a href="lists.html">Lists, search and model</a></li><li><a href="export.html">Export and print</a></li></ul>
+<h2>Check</h2><ul><li><a href="checking.html">Check a drawing</a></li><li><a href="clean-up.html">Clean up</a></li><li><a href="review.html">Look closer and compare</a></li></ul>
+<h2>Profiles</h2><ul><li><a href="profiles.html">Design a profile</a></li><li><a href="control-diagrams.html">Control diagrams</a></li></ul>
+<h2>Reference</h2><ul><li><a href="shortcuts.html">Shortcuts</a></li><li><a href="checks.html">All checks</a></li><li><a href="symbols.html">Symbols of the DISC Profile</a></li><li><a href="dexpi.html">DEXPI in five minutes</a></li><li><a href="trouble.html">When something is wrong</a></li></ul></nav>
+<main id="main">
+<h1 id="properties-and-tags">Properties and tags</h1>
+<p>Everything a drawing knows beyond its lines is a property: tags, sizes, pressures, line numbers. Fill
+them in under <strong>Properties</strong> on the right (<kbd>P</kbd> <span class="then">then</span> <kbd>P</kbd>).</p>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:372px" data-w="372" data-h="836"><img src="images/properties.webp" alt="Properties of a pump" width="372" height="836" loading="lazy"><span class="mark" style="left:1.882%;top:3.469%;width:96.505%;height:3.589%"><span class="sign tl">1</span></span><span class="mark" style="left:15.591%;top:8.014%;width:73.925%;height:2.153%"><span class="sign tl">2</span></span><span class="mark" style="left:4.301%;top:11.722%;width:77.688%;height:2.632%"><span class="sign tl">3</span></span><span class="mark" style="left:40.860%;top:19.139%;width:47.581%;height:3.589%"><span class="sign tl">4</span></span><span class="mark" style="left:40.860%;top:26.794%;width:41.398%;height:3.589%"><span class="sign tl">5</span></span><span class="mark" style="left:87.903%;top:34.450%;width:8.065%;height:3.589%"><span class="sign r">6</span></span><span class="mark" style="left:4.301%;top:95.694%;width:91.667%;height:3.589%"><span class="sign tl">7</span></span></button><figcaption>Properties of a pump</figcaption></figure>
+<ol class="legend">
+<li>Search for a property by name</li>
+<li>Show all, only those filled in, or only the required ones</li>
+<li>The symbol: its place, angle and size</li>
+<li>A property. Rest the pointer on its name to read what the specification says about it</li>
+<li>A number with its unit</li>
+<li>What to do with an empty value</li>
+<li>Properties that DEXPI has, but the profile does not allow here</li>
+</ol>
+<p>With nothing selected, Properties shows the sheet itself: its number, name, revision and plant data.</p>
+<h2 id="which-properties-there-are">Which properties there are<a class="here" href="#which-properties-there-are" aria-label="Link to this part">#</a></h2>
+<p>The form comes from the DEXPI specification and the profile of the sheet. So it differs from class to
+class, and grows when the profile adds something.</p>
+<ul>
+<li>A <strong>star</strong> means that somebody requires it: DEXPI, the profile, or the rules for a delivery. The tooltip says who.</li>
+<li><strong>Amber</strong> means that something is missing, or filled in where the profile does not allow it.</li>
+</ul>
+<p>A pipe shows its segment and pipeline too, one under the other. Put the line number and piping class on
+the pipeline, and they count for all of it.</p>
+<h2 id="numbers-with-a-unit">Numbers with a unit<a class="here" href="#numbers-with-a-unit" aria-label="Link to this part">#</a></h2>
+<p>Choose the unit beside the number. Changing the unit does not convert the number: 10 bar becomes 10 kPa.</p>
+<h2 id="several-items-at-once">Several items at once<a class="here" href="#several-items-at-once" aria-label="Link to this part">#</a></h2>
+<p>Select items of the same class. You see the values of the first one, and what you change goes to all.</p>
+<h2 id="empty-undefined-and-missing">Empty, undefined and missing<a class="here" href="#empty-undefined-and-missing" aria-label="Link to this part">#</a></h2>
+<p>These are different things in a DEXPI file. The menu beside each field chooses:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Choice</th>
+<th>Means</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Remove</td>
+<td>The file says nothing about it</td>
+<td>Not filled in yet</td>
+</tr>
+<tr>
+<td>Set to undefined</td>
+<td>There is no known value</td>
+<td>The vendor has not told us</td>
+</tr>
+<tr>
+<td>Set to empty text</td>
+<td>It is known to be nothing</td>
+<td>A tag without a suffix</td>
+</tr>
+</tbody></table></div>
+<p>Undefined is enough for DEXPI and the profile, but not for a delivery.</p>
+<h2 id="tags-on-the-drawing">Tags on the drawing<a class="here" href="#tags-on-the-drawing" aria-label="Link to this part">#</a></h2>
+<p>A symbol shows the tag from its properties, so you never type it on the drawing. In the DISC Profile,
+equipment shows <strong>Object display name</strong>. Instruments show <strong>Tag type</strong> and <strong>Process instrumentation
+function number</strong>.</p>
+<p>To see which properties a symbol shows, <a href="review.html#look-at-a-symbol">look at it</a>.</p>
+<h2 id="number-several-items">Number several items<a class="here" href="#number-several-items" aria-label="Link to this part">#</a></h2>
+<ol class="steps">
+<li>Select the items.</li>
+<li>Press <kbd>S</kbd> <span class="then">then</span> <kbd>N</kbd>, or click <strong>Number…</strong> in the ribbon.</li>
+<li>Fill in the text before the number, the first number and how many digits. The dialog shows what you will get.</li>
+<li>Choose the property to write to, and click <strong>Number</strong>.</li>
+</ol>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:444px" data-w="444" data-h="356"><img src="images/number.webp" alt="Numbering five valves" width="444" height="356" loading="lazy"></button><figcaption>Numbering five valves</figcaption></figure>
+<p>They are numbered from left to right, and then down.</p>
+<h2 id="parts-and-what-is-not-drawn">Parts and what is not drawn<a class="here" href="#parts-and-what-is-not-drawn" aria-label="Link to this part">#</a></h2>
+<p>Some objects have parts that are not on the drawing, such as the chambers of a vessel. They are listed
+under <strong>Parts</strong>. <strong>Not on the drawing</strong> has what belongs to the whole sheet, such as instrument loops.
+Click one to fill in its properties. <strong>Add…</strong> under the list makes a new one, and the bin deletes one.</p>
+
+<nav class="turn" aria-label="Pages before and after"><a class="before" href="instruments.html"><small>Before</small>Instruments and signals</a><a class="after" href="annotate.html"><small>Next</small>Notes, shapes and clouds</a></nav>
+</main>
+<aside class="contents"><h2>On this page</h2><ul><li><a href="#which-properties-there-are">Which properties there are</a></li><li><a href="#numbers-with-a-unit">Numbers with a unit</a></li><li><a href="#several-items-at-once">Several items at once</a></li><li><a href="#empty-undefined-and-missing">Empty, undefined and missing</a></li><li><a href="#tags-on-the-drawing">Tags on the drawing</a></li><li><a href="#number-several-items">Number several items</a></li><li><a href="#parts-and-what-is-not-drawn">Parts and what is not drawn</a></li></ul></aside>
+</div>
+</body>
+</html>

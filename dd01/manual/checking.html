@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check a drawing - DEXPI Designer manual</title>
+<script>document.documentElement.dataset.theme = localStorage.getItem("dexpi-designer:theme") === "dark" ? "dark" : "light";</script>
+<link rel="stylesheet" href="manual.css">
+<script type="module" src="manual.js" data-theme-key="dexpi-designer:theme"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header>
+<button type="button" id="menu-button" aria-label="Pages" aria-expanded="false" aria-controls="menu">☰</button>
+<a class="name" href="index.html">DEXPI Designer <span>manual</span></a>
+<div class="search" role="search">
+<input type="search" id="search" placeholder="Search the manual" aria-label="Search the manual" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found">
+<kbd>/</kbd>
+<ol id="found" role="listbox" aria-label="Found" hidden></ol>
+</div>
+<button type="button" id="theme-button" aria-label="Switch between light and dark">◐</button>
+<a class="app" href="../index.html">Open the app</a>
+</header>
+<div class="page">
+<nav id="menu" aria-label="Pages of the manual"><h2>Start</h2><ul><li><a href="index.html">DEXPI Designer manual</a></li><li><a href="getting-started.html">Your first P&amp;ID</a></li><li><a href="tasks.html">How do I …?</a></li><li><a href="screen.html">The screen</a></li></ul>
+<h2>Draw</h2><ul><li><a href="items.html">Items and symbols</a></li><li><a href="lines.html">Pipes</a></li><li><a href="instruments.html">Instruments and signals</a></li><li><a href="properties.html">Properties and tags</a></li><li><a href="annotate.html">Notes, shapes and clouds</a></li><li><a href="sheet-setup.html">Paper, frame and title block</a></li></ul>
+<h2>Projects</h2><ul><li><a href="files.html">Files and saving</a></li><li><a href="many-sheets.html">Many sheets</a></li><li><a href="lists.html">Lists, search and model</a></li><li><a href="export.html">Export and print</a></li></ul>
+<h2>Check</h2><ul><li><a href="checking.html" aria-current="page">Check a drawing</a></li><li><a href="clean-up.html">Clean up</a></li><li><a href="review.html">Look closer and compare</a></li></ul>
+<h2>Profiles</h2><ul><li><a href="profiles.html">Design a profile</a></li><li><a href="control-diagrams.html">Control diagrams</a></li></ul>
+<h2>Reference</h2><ul><li><a href="shortcuts.html">Shortcuts</a></li><li><a href="checks.html">All checks</a></li><li><a href="symbols.html">Symbols of the DISC Profile</a></li><li><a href="dexpi.html">DEXPI in five minutes</a></li><li><a href="trouble.html">When something is wrong</a></li></ul></nav>
+<main id="main">
+<h1 id="check-a-drawing">Check a drawing</h1>
+<p>The app checks while you draw. It tells you, and changes nothing by itself.</p>
+<h2 id="open-ends">Open ends<a class="here" href="#open-ends" aria-label="Link to this part">#</a></h2>
+<p>Red circles mark what is not connected: loose ends of pipes and signals, and free connection points.</p>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:393px" data-w="393" data-h="262"><img src="images/open-ends.webp" alt="A pipe with two loose ends" width="393" height="262" loading="lazy"><span class="mark" style="left:26.209%;top:32.443%;width:5.344%;height:8.015%"><span class="sign t">1</span></span><span class="mark" style="left:60.051%;top:32.443%;width:5.344%;height:8.015%"><span class="sign t">2</span></span><span class="mark" style="left:72.265%;top:91.221%;width:27.481%;height:8.779%"><span class="sign tl">3</span></span></button><figcaption>A pipe with two loose ends</figcaption></figure>
+<ol class="legend">
+<li>A loose end</li>
+<li>The other one</li>
+<li>How many there are. Click to hide or show the circles</li>
+</ol>
+<p>Rest the pointer on a circle to read what is not connected. The circles are only on your screen. A line may
+well be meant to end there, and then you leave it.</p>
+<h2 id="quick-fixes">Quick fixes<a class="here" href="#quick-fixes" aria-label="Link to this part">#</a></h2>
+<p><strong>Amber circles</strong> mark what looks connected and is not, such as two pipe ends with a small gap between them.
+Drawings from other programs often have these.</p>
+<figure class="film"><video src="clips/quick-fix.webm" poster="clips/quick-fix.webp" muted loop playsinline controls preload="none" aria-label="Connecting two pipe ends"></video><figcaption>Connecting two pipe ends</figcaption></figure>
+<ol class="steps">
+<li>Rest the pointer on the circle to read what is wrong.</li>
+<li>Right-click it. The fix is at the top of the menu.</li>
+</ol>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:891px" data-w="891" data-h="696"><img src="images/quick-fix.webp" alt="The fix at the top of the menu" width="891" height="696" loading="lazy"></button><figcaption>The fix at the top of the menu</figcaption></figure>
+<p>The button under the drawing (<kbd>Z</kbd> <span class="then">then</span> <kbd>F</kbd>) goes to the next one. To do all of one kind at once, use the Problems panel.</p>
+<h2 id="problems-panel">Problems panel<a class="here" href="#problems-panel" aria-label="Link to this part">#</a></h2>
+<p>The <strong>Problems</strong> panel (<kbd>P</kbd> <span class="then">then</span> <kbd>E</kbd>) lists what the checks found on all sheets.</p>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:1014px" data-w="1014" data-h="166"><img src="images/problems.webp" alt="The Problems panel" width="1014" height="166" loading="lazy"></button><figcaption>The Problems panel</figcaption></figure>
+<ul>
+<li>Open a check to see each place. Click a place to go there.</li>
+<li>The question mark opens <a href="checks.html">the page with all checks</a> at this one.</li>
+<li>Some have a button that puts all of them right, such as <strong>Connect all</strong> and <strong>Add ids</strong>.</li>
+</ul>
+<p>The signs tell how serious it is:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Sign</th>
+<th>Means</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Error</td>
+<td>The file breaks DEXPI&#39;s rules. Others may not be able to read it. Put it right</td>
+</tr>
+<tr>
+<td>Warning</td>
+<td>Probably a mistake</td>
+</tr>
+<tr>
+<td>Information</td>
+<td>Worth a look, and often meant</td>
+</tr>
+</tbody></table></div>
+<h2 id="what-is-checked">What is checked<a class="here" href="#what-is-checked" aria-label="Link to this part">#</a></h2>
+<ul>
+<li><strong>DEXPI</strong>: the file is right, and every value fits the specification.</li>
+<li><strong>Connections</strong>: nothing hangs loose, and sizes and piping classes agree.</li>
+<li><strong>The profile</strong>: only what it allows, and symbols used the way it says.</li>
+<li><strong>The delivery</strong>, with the DISC Profile: what DISC wants in a sheet that is handed over.</li>
+<li><strong>The whole project</strong>: numbers and tags used twice, and connectors that lead nowhere.</li>
+</ul>
+<p>Each sheet is checked against the profiles it uses itself.</p>
+
+<nav class="turn" aria-label="Pages before and after"><a class="before" href="export.html"><small>Before</small>Export and print</a><a class="after" href="clean-up.html"><small>Next</small>Clean up</a></nav>
+</main>
+<aside class="contents"><h2>On this page</h2><ul><li><a href="#open-ends">Open ends</a></li><li><a href="#quick-fixes">Quick fixes</a></li><li><a href="#problems-panel">Problems panel</a></li><li><a href="#what-is-checked">What is checked</a></li></ul></aside>
+</div>
+</body>
+</html>

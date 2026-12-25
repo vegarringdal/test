@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16mm" height="20mm" viewBox="-7 -11 16 20">
+  <rect x="-7" y="-11" width="16" height="20" fill="white"/>
+  <polygon points="-1.5625,-6 1.5625,-6 1.5625,-2.875 -1.5625,-2.875" fill="none" stroke="rgb(0,0,0)" stroke-width="0.25" stroke-linecap="round" stroke-linejoin="round"/>
+  <text transform="translate(-0.0313,-4.2188)" font-family="Arial, Carlito, 'Liberation Sans', sans-serif" font-size="0.9375" text-anchor="middle" fill="rgb(0,0,0)" y="0">P</text>
+  <polyline points="0,0 0,-2.875" fill="none" stroke="rgb(0,0,0)" stroke-width="0.25" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="4,-2 0,0 4,2" fill="rgb(0,0,0)" stroke="rgb(0,0,0)" stroke-width="0.25" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="-2,4 0,0 2,4" fill="rgb(0,0,0)" stroke="rgb(0,0,0)" stroke-width="0.25" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

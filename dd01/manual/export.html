@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Export and print - DEXPI Designer manual</title>
+<script>document.documentElement.dataset.theme = localStorage.getItem("dexpi-designer:theme") === "dark" ? "dark" : "light";</script>
+<link rel="stylesheet" href="manual.css">
+<script type="module" src="manual.js" data-theme-key="dexpi-designer:theme"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header>
+<button type="button" id="menu-button" aria-label="Pages" aria-expanded="false" aria-controls="menu">☰</button>
+<a class="name" href="index.html">DEXPI Designer <span>manual</span></a>
+<div class="search" role="search">
+<input type="search" id="search" placeholder="Search the manual" aria-label="Search the manual" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found">
+<kbd>/</kbd>
+<ol id="found" role="listbox" aria-label="Found" hidden></ol>
+</div>
+<button type="button" id="theme-button" aria-label="Switch between light and dark">◐</button>
+<a class="app" href="../index.html">Open the app</a>
+</header>
+<div class="page">
+<nav id="menu" aria-label="Pages of the manual"><h2>Start</h2><ul><li><a href="index.html">DEXPI Designer manual</a></li><li><a href="getting-started.html">Your first P&amp;ID</a></li><li><a href="tasks.html">How do I …?</a></li><li><a href="screen.html">The screen</a></li></ul>
+<h2>Draw</h2><ul><li><a href="items.html">Items and symbols</a></li><li><a href="lines.html">Pipes</a></li><li><a href="instruments.html">Instruments and signals</a></li><li><a href="properties.html">Properties and tags</a></li><li><a href="annotate.html">Notes, shapes and clouds</a></li><li><a href="sheet-setup.html">Paper, frame and title block</a></li></ul>
+<h2>Projects</h2><ul><li><a href="files.html">Files and saving</a></li><li><a href="many-sheets.html">Many sheets</a></li><li><a href="lists.html">Lists, search and model</a></li><li><a href="export.html" aria-current="page">Export and print</a></li></ul>
+<h2>Check</h2><ul><li><a href="checking.html">Check a drawing</a></li><li><a href="clean-up.html">Clean up</a></li><li><a href="review.html">Look closer and compare</a></li></ul>
+<h2>Profiles</h2><ul><li><a href="profiles.html">Design a profile</a></li><li><a href="control-diagrams.html">Control diagrams</a></li></ul>
+<h2>Reference</h2><ul><li><a href="shortcuts.html">Shortcuts</a></li><li><a href="checks.html">All checks</a></li><li><a href="symbols.html">Symbols of the DISC Profile</a></li><li><a href="dexpi.html">DEXPI in five minutes</a></li><li><a href="trouble.html">When something is wrong</a></li></ul></nav>
+<main id="main">
+<h1 id="export-and-print">Export and print</h1>
+<p>Press <kbd>Ctrl</kbd><span class="plus">+</span><kbd>E</kbd>. An export is a copy, and your project stays as it is.</p>
+<figure><button type="button" class="frame" aria-label="Show larger" style="max-width:464px" data-w="464" data-h="256"><img src="images/export.webp" alt="The Export dialog" width="464" height="256" loading="lazy"></button><figcaption>The Export dialog</figcaption></figure>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Choice</th>
+<th>Use it to</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>DEXPI XML</td>
+<td>Give one sheet to another program</td>
+</tr>
+<tr>
+<td>PDF</td>
+<td>Send or print the open sheet, true to size</td>
+</tr>
+<tr>
+<td>SVG</td>
+<td>Put the drawing in a document or web page</td>
+</tr>
+<tr>
+<td>All in PDF</td>
+<td>Send every sheet in one file</td>
+</tr>
+<tr>
+<td>Project</td>
+<td>Send the whole project in a zip. It can be opened here again</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li><strong>Red and amber circles, the grid and the reference image</strong> are never in an export.</li>
+<li><strong>Colours</strong> can go along. Turn on a <a href="review.html#colour-by-a-property">highlight</a> first, and the dialog offers <strong>Colours and legend in PDF and SVG</strong>.</li>
+<li><strong>Gaps where lines cross</strong> are in PDF and SVG when they are turned on in Settings.</li>
+</ul>
+<h2 id="print">Print<a class="here" href="#print" aria-label="Link to this part">#</a></h2>
+<p>Export a PDF and print it from there. Choose actual size, and not &quot;fit to page&quot;, to keep the scale.</p>
+<h2 id="before-you-send-dexpi-to-others">Before you send DEXPI to others<a class="here" href="#before-you-send-dexpi-to-others" aria-label="Link to this part">#</a></h2>
+<ol class="steps">
+<li>Look at the <a href="checking.html">Problems</a> panel, and put errors right.</li>
+<li>With the DISC Profile, look at <strong>Missing permanent ids</strong> and <strong>Values missing for delivery</strong> there.</li>
+<li>Save, and send the files from your folder. Or export the project as a zip.</li>
+</ol>
+
+<nav class="turn" aria-label="Pages before and after"><a class="before" href="lists.html"><small>Before</small>Lists, search and model</a><a class="after" href="checking.html"><small>Next</small>Check a drawing</a></nav>
+</main>
+<aside class="contents"><h2>On this page</h2><ul><li><a href="#print">Print</a></li><li><a href="#before-you-send-dexpi-to-others">Before you send DEXPI to others</a></li></ul></aside>
+</div>
+</body>
+</html>
